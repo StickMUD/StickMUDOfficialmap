@@ -41592,6 +41592,234 @@
       <exit direction="southwest" target="48203"/>
       <exit direction="northwest" target="48170"/>
    </room>
+   <room id="59350" area="178" title="The marketplace" environment="61">
+      <coord x="45" y="8" z="0" />
+   </room>
+   <room id="59301" area="178" title="A farming hamlet" environment="67">
+      <coord x="-49" y="-7" z="0" />
+   </room>
+   <room id="59368" area="178" title="A quiet village" environment="67">
+      <coord x="45" y="-13" z="0" />
+   </room>
+   <room id="59338" area="178" title="A merchant district" environment="61">
+      <coord x="43" y="10" z="0" />
+   </room>
+   <room id="59307" area="178" title="A quiet village" environment="67">
+      <coord x="-48" y="-8" z="0" />
+   </room>
+   <room id="59312" area="178" title="A quiet village" environment="67">
+      <coord x="-47" y="-8" z="0" />
+   </room>
+   <room id="59336" area="178" title="A busy street" environment="61">
+      <coord x="43" y="12" z="0" />
+   </room>
+   <room id="59351" area="178" title="A small village" environment="67">
+      <coord x="42" y="-11" z="0" />
+   </room>
+   <room id="59355" area="178" title="A rustic settlement" environment="67">
+      <coord x="42" y="-15" z="0" />
+   </room>
+   <room id="59347" area="178" title="The town center" environment="61">
+      <coord x="45" y="11" z="0" />
+   </room>
+   <room id="59359" area="178" title="A village square" environment="67">
+      <coord x="43" y="-14" z="0" />
+   </room>
+   <room id="59362" area="178" title="A farming hamlet" environment="67">
+      <coord x="44" y="-12" z="0" />
+   </room>
+   <room id="59360" area="178" title="A rustic settlement" environment="67">
+      <coord x="43" y="-15" z="0" />
+   </room>
+   <room id="59364" area="178" title="A village square" environment="67">
+      <coord x="44" y="-14" z="0" />
+   </room>
+   <room id="59314" area="178" title="A rustic settlement" environment="67">
+      <coord x="-47" y="-10" z="0" />
+   </room>
+   <room id="59343" area="178" title="A merchant district" environment="61">
+      <coord x="44" y="10" z="0" />
+   </room>
+   <room id="59358" area="178" title="A quiet village" environment="67">
+      <coord x="43" y="-13" z="0" />
+   </room>
+   <room id="59372" area="178" title="A farming hamlet" environment="67">
+      <coord x="46" y="-12" z="0" />
+   </room>
+   <room id="59304" area="178" title="A rustic settlement" environment="67">
+      <coord x="-49" y="-10" z="0" />
+   </room>
+   <room id="59356" area="178" title="A small village" environment="67">
+      <coord x="43" y="-11" z="0" />
+   </room>
+   <room id="59376" area="178" title="A cobblestone city road" environment="12">
+      <coord x="-1" y="-1" z="0" />
+   </room>
+   <room id="59326" area="178" title="A busy street" environment="61">
+      <coord x="41" y="12" z="0" />
+   </room>
+   <room id="59320" area="178" title="A small village" environment="67">
+      <coord x="-46" y="-11" z="0" />
+   </room>
+   <room id="59316" area="178" title="A farming hamlet" environment="67">
+      <coord x="-46" y="-7" z="0" />
+   </room>
+   <room id="59341" area="178" title="A busy street" environment="61">
+      <coord x="44" y="12" z="0" />
+   </room>
+   <room id="59361" area="178" title="A small village" environment="67">
+      <coord x="44" y="-11" z="0" />
+   </room>
+   <room id="59342" area="178" title="The town center" environment="61">
+      <coord x="44" y="11" z="0" />
+   </room>
+   <room id="59306" area="178" title="A farming hamlet" environment="67">
+      <coord x="-48" y="-7" z="0" />
+   </room>
+   <room id="59334" area="178" title="A town square" environment="61">
+      <coord x="42" y="9" z="0" />
+   </room>
+   <room id="59353" area="178" title="A quiet village" environment="67">
+      <coord x="42" y="-13" z="0" />
+   </room>
+   <room id="59345" area="178" title="The marketplace" environment="61">
+      <coord x="44" y="8" z="0" />
+   </room>
+   <room id="59349" area="178" title="A town square" environment="61">
+      <coord x="45" y="9" z="0" />
+   </room>
+   <room id="59333" area="178" title="A merchant district" environment="61">
+      <coord x="42" y="10" z="0" />
+   </room>
+   <room id="59365" area="178" title="A rustic settlement" environment="67">
+      <coord x="44" y="-15" z="0" />
+   </room>
+   <room id="59337" area="178" title="The town center" environment="61">
+      <coord x="43" y="11" z="0" />
+   </room>
+   <room id="59309" area="178" title="A rustic settlement" environment="67">
+      <coord x="-48" y="-10" z="0" />
+   </room>
+   <room id="59346" area="178" title="A busy street" environment="61">
+      <coord x="45" y="12" z="0" />
+   </room>
+   <room id="59371" area="178" title="A small village" environment="67">
+      <coord x="46" y="-11" z="0" />
+   </room>
+   <room id="59325" area="178" title="A small village" environment="67">
+      <coord x="-45" y="-11" z="0" />
+   </room>
+   <room id="59305" area="178" title="A small village" environment="67">
+      <coord x="-49" y="-11" z="0" />
+   </room>
+   <room id="59374" area="178" title="A village square" environment="67">
+      <coord x="46" y="-14" z="0" />
+   </room>
+   <room id="59317" area="178" title="A quiet village" environment="67">
+      <coord x="-46" y="-8" z="0" />
+   </room>
+   <room id="59366" area="178" title="A small village" environment="67">
+      <coord x="45" y="-11" z="0" />
+   </room>
+   <room id="59331" area="178" title="A busy street" environment="61">
+      <coord x="42" y="12" z="0" />
+   </room>
+   <room id="59352" area="178" title="A farming hamlet" environment="67">
+      <coord x="42" y="-12" z="0" />
+   </room>
+   <room id="59369" area="178" title="A village square" environment="67">
+      <coord x="45" y="-14" z="0" />
+   </room>
+   <room id="59354" area="178" title="A village square" environment="67">
+      <coord x="42" y="-14" z="0" />
+   </room>
+   <room id="59367" area="178" title="A farming hamlet" environment="67">
+      <coord x="45" y="-12" z="0" />
+   </room>
+   <room id="59363" area="178" title="A quiet village" environment="67">
+      <coord x="44" y="-13" z="0" />
+   </room>
+   <room id="59330" area="178" title="The marketplace" environment="61">
+      <coord x="41" y="8" z="0" />
+   </room>
+   <room id="59322" area="178" title="A quiet village" environment="67">
+      <coord x="-45" y="-8" z="0" />
+   </room>
+   <room id="59323" area="178" title="A village square" environment="67">
+      <coord x="-45" y="-9" z="0" />
+   </room>
+   <room id="59318" area="178" title="A village square" environment="67">
+      <coord x="-46" y="-9" z="0" />
+   </room>
+   <room id="59313" area="178" title="A village square" environment="67">
+      <coord x="-47" y="-9" z="0" />
+   </room>
+   <room id="59328" area="178" title="A merchant district" environment="61">
+      <coord x="41" y="10" z="0" />
+   </room>
+   <room id="59340" area="178" title="The marketplace" environment="61">
+      <coord x="43" y="8" z="0" />
+   </room>
+   <room id="59344" area="178" title="A town square" environment="61">
+      <coord x="44" y="9" z="0" />
+   </room>
+   <room id="59324" area="178" title="A rustic settlement" environment="67">
+      <coord x="-45" y="-10" z="0" />
+   </room>
+   <room id="59308" area="178" title="A village square" environment="67">
+      <coord x="-48" y="-9" z="0" />
+   </room>
+   <room id="59375" area="178" title="A rustic settlement" environment="67">
+      <coord x="46" y="-15" z="0" />
+   </room>
+   <room id="59329" area="178" title="A town square" environment="61">
+      <coord x="41" y="9" z="0" />
+   </room>
+   <room id="59311" area="178" title="A farming hamlet" environment="67">
+      <coord x="-47" y="-7" z="0" />
+   </room>
+   <room id="59332" area="178" title="The town center" environment="61">
+      <coord x="42" y="11" z="0" />
+   </room>
+   <room id="59373" area="178" title="A quiet village" environment="67">
+      <coord x="46" y="-13" z="0" />
+   </room>
+   <room id="59370" area="178" title="A rustic settlement" environment="67">
+      <coord x="45" y="-15" z="0" />
+   </room>
+   <room id="59327" area="178" title="The town center" environment="61">
+      <coord x="41" y="11" z="0" />
+   </room>
+   <room id="59310" area="178" title="A small village" environment="67">
+      <coord x="-48" y="-11" z="0" />
+   </room>
+   <room id="59319" area="178" title="A rustic settlement" environment="67">
+      <coord x="-46" y="-10" z="0" />
+   </room>
+   <room id="59302" area="178" title="A quiet village" environment="67">
+      <coord x="-49" y="-8" z="0" />
+   </room>
+   <room id="59315" area="178" title="A small village" environment="67">
+      <coord x="-47" y="-11" z="0" />
+   </room>
+   <room id="59321" area="178" title="A farming hamlet" environment="67">
+      <coord x="-45" y="-7" z="0" />
+   </room>
+   <room id="59303" area="178" title="A village square" environment="67">
+      <coord x="-49" y="-9" z="0" />
+   </room>
+   <room id="59339" area="178" title="A town square" environment="61">
+      <coord x="43" y="9" z="0" />
+   </room>
+   <room id="59335" area="178" title="The marketplace" environment="61">
+      <coord x="42" y="8" z="0" />
+   </room>
+   <room id="59357" area="178" title="A farming hamlet" environment="67">
+      <coord x="43" y="-12" z="0" />
+   </room>
+   <room id="59348" area="178" title="A merchant district" environment="61">
+      <coord x="45" y="10" z="0" />
+   </room>
    <room id="1562" area="45" title="End of path" environment="39">
       <coord x="-2" y="-2" z="0" />
       <exit direction="south" target="1561"/>
@@ -177998,678 +178226,682 @@
       <exit direction="out" target="42568"/>
    </room>
    <room id="59237" area="183" title="West Oakheart Walk" environment="12">
-      <coord x="-8" y="6" z="0" />
+      <coord x="2" y="6" z="0" />
       <exit direction="east" target="59236"/>
       <exit direction="west" target="59238"/>
    </room>
    <room id="59232" area="183" title="West Oakheart Walk" environment="12">
-      <coord x="-4" y="6" z="0" />
+      <coord x="6" y="6" z="0" />
       <exit direction="east" target="59231"/>
       <exit direction="west" target="59234"/>
    </room>
    <room id="59239" area="183" title="North Mossback Row" environment="12">
-      <coord x="-9" y="5" z="0" />
-      <exit direction="north" target="59238"/>
+      <coord x="1" y="5" z="0" />
       <exit direction="south" target="59240"/>
+      <exit direction="north" target="59238"/>
    </room>
    <room id="59069" area="183" title="Inside a building" environment="9">
-      <coord x="-5" y="1" z="0" />
+      <coord x="5" y="1" z="0" />
       <exit direction="south" target="59195" door="1"/>
    </room>
    <room id="59190" area="183" title="West Fernshade Walk" environment="12">
-      <coord x="-2" y="0" z="0" />
+      <coord x="8" y="0" z="0" />
       <exit direction="east" target="59188"/>
       <exit direction="west" target="59191"/>
    </room>
    <room id="59243" area="183" title="South Mossback Row" environment="12">
-      <coord x="-9" y="-2" z="0" />
-      <exit direction="north" target="59201"/>
+      <coord x="1" y="-2" z="0" />
       <exit direction="south" target="59244"/>
+      <exit direction="north" target="59201"/>
    </room>
    <room id="59281" area="183" title="South Elderbough Row" environment="12">
-      <coord x="-3" y="-2" z="0" />
-      <exit direction="north" target="59193"/>
+      <coord x="7" y="-2" z="0" />
       <exit direction="south" target="59280"/>
+      <exit direction="north" target="59193"/>
    </room>
    <room id="59089" area="183" title="Hearthside Axe Forge" environment="9">
-      <coord x="-4" y="3" z="0" />
+      <coord x="6" y="3" z="0" />
       <exit direction="east" target="59283" door="1"/>
    </room>
    <room id="59229" area="183" title="West Oakheart Walk" environment="12">
-      <coord x="-1" y="6" z="0" />
+      <coord x="9" y="6" z="0" />
       <exit direction="east" target="59228"/>
       <exit direction="west" target="59230"/>
       <exit direction="south" target="59105" door="1"/>
    </room>
    <room id="59188" area="183" title="West Fernshade Walk" environment="12">
-      <coord x="-1" y="0" z="0" />
+      <coord x="9" y="0" z="0" />
       <exit direction="east" target="59187"/>
       <exit direction="west" target="59190"/>
-      <exit direction="north" target="59077" door="1"/>
       <exit direction="south" target="59076" door="1"/>
+      <exit direction="north" target="59077" door="1"/>
    </room>
    <room id="59064" area="183" title="Stillbrook Blades" environment="9">
-      <coord x="-7" y="-1" z="0" />
+      <coord x="3" y="-1" z="0" />
       <exit direction="north" target="59197" door="1"/>
    </room>
    <room id="59191" area="183" title="Crossing of Fernshade Walk and Elderbough Row" environment="12">
-      <coord x="-3" y="0" z="0" />
+      <coord x="7" y="0" z="0" />
       <exit direction="east" target="59190"/>
       <exit direction="west" target="59192"/>
       <exit direction="north" target="59194"/>
       <exit direction="south" target="59193"/>
    </room>
    <room id="59284" area="183" title="North Elderbough Row" environment="12">
-      <coord x="-3" y="4" z="0" />
-      <exit direction="north" target="59233"/>
+      <coord x="7" y="4" z="0" />
       <exit direction="south" target="59283"/>
+      <exit direction="north" target="59233"/>
    </room>
    <room id="59231" area="183" title="Crossing of Oakheart Walk and Elderbough Row" environment="12">
-      <coord x="-3" y="6" z="0" />
+      <coord x="7" y="6" z="0" />
       <exit direction="east" target="59230"/>
       <exit direction="west" target="59232"/>
       <exit direction="south" target="59233"/>
    </room>
    <room id="59195" area="183" title="West Fernshade Walk" environment="12">
-      <coord x="-5" y="0" z="0" />
+      <coord x="5" y="0" z="0" />
       <exit direction="east" target="59192"/>
       <exit direction="west" target="59196"/>
-      <exit direction="north" target="59069" door="1"/>
       <exit direction="south" target="59068" door="1"/>
+      <exit direction="north" target="59069" door="1"/>
    </room>
    <room id="59199" area="183" title="Crossing of Fernshade Walk and Mossback Row" environment="12">
-      <coord x="-9" y="0" z="0" />
+      <coord x="1" y="0" z="0" />
       <exit direction="east" target="59198"/>
       <exit direction="west" target="59200"/>
       <exit direction="north" target="59202"/>
       <exit direction="south" target="59201"/>
    </room>
    <room id="59236" area="183" title="West Oakheart Walk" environment="12">
-      <coord x="-7" y="6" z="0" />
+      <coord x="3" y="6" z="0" />
       <exit direction="east" target="59235"/>
       <exit direction="west" target="59237"/>
       <exit direction="south" target="59100" door="1"/>
    </room>
    <room id="59233" area="183" title="North Elderbough Row" environment="12">
-      <coord x="-3" y="5" z="0" />
-      <exit direction="north" target="59231"/>
+      <coord x="7" y="5" z="0" />
       <exit direction="south" target="59284"/>
+      <exit direction="north" target="59231"/>
    </room>
    <room id="59241" area="183" title="North Mossback Row" environment="12">
-      <coord x="-9" y="3" z="0" />
+      <coord x="1" y="3" z="0" />
       <exit direction="east" target="59116" door="1"/>
       <exit direction="north" target="59240"/>
       <exit direction="south" target="59242"/>
    </room>
    <room id="59238" area="183" title="Crossing of Oakheart Walk and Mossback Row" environment="12">
-      <coord x="-9" y="6" z="0" />
+      <coord x="1" y="6" z="0" />
       <exit direction="east" target="59237"/>
       <exit direction="south" target="59239"/>
    </room>
    <room id="59201" area="183" title="South Mossback Row" environment="12">
-      <coord x="-9" y="-1" z="0" />
-      <exit direction="north" target="59199"/>
+      <coord x="1" y="-1" z="0" />
       <exit direction="south" target="59243"/>
+      <exit direction="north" target="59199"/>
    </room>
    <room id="59193" area="183" title="South Elderbough Row" environment="12">
-      <coord x="-3" y="-1" z="0" />
-      <exit direction="north" target="59191"/>
+      <coord x="7" y="-1" z="0" />
       <exit direction="south" target="59281"/>
+      <exit direction="north" target="59191"/>
    </room>
    <room id="59235" area="183" title="West Oakheart Walk" environment="12">
-      <coord x="-6" y="6" z="0" />
+      <coord x="4" y="6" z="0" />
       <exit direction="east" target="59234"/>
       <exit direction="west" target="59236"/>
    </room>
    <room id="59068" area="183" title="Inside a building" environment="9">
-      <coord x="-5" y="-1" z="0" />
+      <coord x="5" y="-1" z="0" />
       <exit direction="north" target="59195" door="1"/>
    </room>
    <room id="59234" area="183" title="West Oakheart Walk" environment="12">
-      <coord x="-5" y="6" z="0" />
+      <coord x="5" y="6" z="0" />
       <exit direction="east" target="59232"/>
       <exit direction="west" target="59235"/>
       <exit direction="south" target="59097" door="1"/>
    </room>
    <room id="59192" area="183" title="West Fernshade Walk" environment="12">
-      <coord x="-4" y="0" z="0" />
+      <coord x="6" y="0" z="0" />
       <exit direction="east" target="59191"/>
       <exit direction="west" target="59195"/>
    </room>
    <room id="59197" area="183" title="West Fernshade Walk" environment="12">
-      <coord x="-7" y="0" z="0" />
+      <coord x="3" y="0" z="0" />
       <exit direction="east" target="59196"/>
       <exit direction="west" target="59198"/>
-      <exit direction="north" target="59065" door="1"/>
       <exit direction="south" target="59064" door="1"/>
+      <exit direction="north" target="59065" door="1"/>
    </room>
    <room id="59282" area="183" title="North Elderbough Row" environment="12">
-      <coord x="-3" y="2" z="0" />
-      <exit direction="north" target="59283"/>
+      <coord x="7" y="2" z="0" />
       <exit direction="south" target="59194"/>
+      <exit direction="north" target="59283"/>
    </room>
    <room id="59242" area="183" title="North Mossback Row" environment="12">
-      <coord x="-9" y="2" z="0" />
-      <exit direction="north" target="59241"/>
+      <coord x="1" y="2" z="0" />
       <exit direction="south" target="59202"/>
+      <exit direction="north" target="59241"/>
    </room>
    <room id="59105" area="183" title="Inside a building" environment="9">
-      <coord x="-1" y="5" z="0" />
+      <coord x="9" y="5" z="0" />
       <exit direction="north" target="59229" door="1"/>
    </room>
    <room id="59200" area="183" title="West Gate of Mossgrove" environment="12">
-      <coord x="-10" y="0" z="0" />
+      <coord x="0" y="0" z="0" />
       <exit direction="east" target="59199"/>
       <exit direction="west" target="59013"/>
    </room>
    <room id="59097" area="183" title="Inside a building" environment="9">
-      <coord x="-5" y="5" z="0" />
+      <coord x="5" y="5" z="0" />
       <exit direction="north" target="59234" door="1"/>
    </room>
    <room id="59196" area="183" title="West Fernshade Walk" environment="12">
-      <coord x="-6" y="0" z="0" />
+      <coord x="4" y="0" z="0" />
       <exit direction="east" target="59195"/>
       <exit direction="west" target="59197"/>
    </room>
    <room id="59202" area="183" title="North Mossback Row" environment="12">
-      <coord x="-9" y="1" z="0" />
-      <exit direction="north" target="59242"/>
+      <coord x="1" y="1" z="0" />
       <exit direction="south" target="59199"/>
+      <exit direction="north" target="59242"/>
    </room>
    <room id="59076" area="183" title="Inside a building" environment="9">
-      <coord x="-1" y="-1" z="0" />
+      <coord x="9" y="-1" z="0" />
       <exit direction="north" target="59188" door="1"/>
    </room>
    <room id="59194" area="183" title="North Elderbough Row" environment="12">
-      <coord x="-3" y="1" z="0" />
-      <exit direction="north" target="59282"/>
+      <coord x="7" y="1" z="0" />
       <exit direction="south" target="59191"/>
+      <exit direction="north" target="59282"/>
    </room>
    <room id="59230" area="183" title="West Oakheart Walk" environment="12">
-      <coord x="-2" y="6" z="0" />
+      <coord x="8" y="6" z="0" />
       <exit direction="east" target="59229"/>
       <exit direction="west" target="59231"/>
    </room>
    <room id="59283" area="183" title="North Elderbough Row" environment="12">
-      <coord x="-3" y="3" z="0" />
-      <exit direction="east" target="59090" door="1"/>
+      <coord x="7" y="3" z="0" />
       <exit direction="west" target="59089" door="1"/>
+      <exit direction="east" target="59090" door="1"/>
       <exit direction="north" target="59284"/>
       <exit direction="south" target="59282"/>
    </room>
    <room id="59065" area="183" title="Inside a building" environment="9">
-      <coord x="-7" y="1" z="0" />
+      <coord x="3" y="1" z="0" />
       <exit direction="south" target="59197" door="1"/>
    </room>
    <room id="59100" area="183" title="Inside a building" environment="9">
-      <coord x="-7" y="5" z="0" />
+      <coord x="3" y="5" z="0" />
       <exit direction="north" target="59236" door="1"/>
    </room>
    <room id="59077" area="183" title="Rootknot Maces" environment="9">
-      <coord x="-1" y="1" z="0" />
+      <coord x="9" y="1" z="0" />
       <exit direction="south" target="59188" door="1"/>
    </room>
    <room id="59116" area="183" title="Inside a building" environment="9">
-      <coord x="-8" y="3" z="0" />
+      <coord x="2" y="3" z="0" />
       <exit direction="west" target="59241" door="1"/>
    </room>
    <room id="59240" area="183" title="North Mossback Row" environment="12">
-      <coord x="-9" y="4" z="0" />
-      <exit direction="north" target="59239"/>
+      <coord x="1" y="4" z="0" />
       <exit direction="south" target="59241"/>
+      <exit direction="north" target="59239"/>
    </room>
    <room id="59198" area="183" title="West Fernshade Walk" environment="12">
-      <coord x="-8" y="0" z="0" />
+      <coord x="2" y="0" z="0" />
       <exit direction="east" target="59197"/>
       <exit direction="west" target="59199"/>
    </room>
    <room id="59090" area="183" title="Inside a building" environment="9">
-      <coord x="-2" y="3" z="0" />
+      <coord x="8" y="3" z="0" />
       <exit direction="west" target="59283" door="1"/>
    </room>
    <room id="59254" area="183" title="West Clanhearth Walk" environment="12">
-      <coord x="-2" y="-6" z="0" />
+      <coord x="8" y="-6" z="0" />
       <exit direction="east" target="59256"/>
       <exit direction="west" target="59253"/>
    </room>
    <room id="59245" area="183" title="South Mossback Row" environment="12">
-      <coord x="-9" y="-4" z="0" />
-      <exit direction="north" target="59244"/>
+      <coord x="1" y="-4" z="0" />
       <exit direction="south" target="59246"/>
+      <exit direction="north" target="59244"/>
    </room>
    <room id="59274" area="183" title="South Stillbrook Row" environment="12">
-      <coord x="3" y="-2" z="0" />
-      <exit direction="north" target="59085"/>
+      <coord x="13" y="-2" z="0" />
       <exit direction="south" target="59275"/>
+      <exit direction="north" target="59085"/>
    </room>
    <room id="59249" area="183" title="West Clanhearth Walk" environment="12">
-      <coord x="-7" y="-6" z="0" />
+      <coord x="3" y="-6" z="0" />
       <exit direction="east" target="59250"/>
       <exit direction="west" target="59248"/>
       <exit direction="north" target="59158" door="1"/>
    </room>
    <room id="59270" area="183" title="South Greenwarden Row" environment="12">
-      <coord x="9" y="-2" z="0" />
-      <exit direction="north" target="59213"/>
+      <coord x="19" y="-2" z="0" />
       <exit direction="south" target="59269"/>
+      <exit direction="north" target="59213"/>
+   </room>
+   <room id="59185" area="183" title="Inside a building" environment="9">
+      <coord x="14" y="3" z="0" />
+      <exit direction="west" target="59272" door="1"/>
    </room>
    <room id="59244" area="183" title="South Mossback Row" environment="12">
-      <coord x="-9" y="-3" z="0" />
+      <coord x="1" y="-3" z="0" />
       <exit direction="east" target="59176" door="1"/>
       <exit direction="north" target="59243"/>
       <exit direction="south" target="59245"/>
    </room>
    <room id="59225" area="183" title="East Oakheart Walk" environment="12">
-      <coord x="2" y="6" z="0" />
+      <coord x="12" y="6" z="0" />
       <exit direction="east" target="59224"/>
       <exit direction="west" target="59227"/>
    </room>
    <room id="59252" area="183" title="West Clanhearth Walk" environment="12">
-      <coord x="-4" y="-6" z="0" />
+      <coord x="6" y="-6" z="0" />
       <exit direction="east" target="59253"/>
       <exit direction="west" target="59251"/>
    </room>
    <room id="59226" area="183" title="North Stillbrook Row" environment="12">
-      <coord x="3" y="5" z="0" />
-      <exit direction="north" target="59224"/>
+      <coord x="13" y="5" z="0" />
       <exit direction="south" target="59273"/>
+      <exit direction="north" target="59224"/>
    </room>
    <room id="59216" area="183" title="North Greenwarden Row" environment="12">
-      <coord x="9" y="4" z="0" />
-      <exit direction="north" target="59217"/>
+      <coord x="19" y="4" z="0" />
       <exit direction="south" target="59215"/>
+      <exit direction="north" target="59217"/>
    </room>
    <room id="59167" area="183" title="Tallspear Works" environment="9">
-      <coord x="8" y="3" z="0" />
+      <coord x="18" y="3" z="0" />
       <exit direction="east" target="59215" door="1"/>
    </room>
    <room id="59227" area="183" title="East Oakheart Walk" environment="12">
-      <coord x="1" y="6" z="0" />
+      <coord x="11" y="6" z="0" />
       <exit direction="east" target="59225"/>
       <exit direction="west" target="59228"/>
       <exit direction="south" target="59108" door="1"/>
    </room>
    <room id="59248" area="183" title="West Clanhearth Walk" environment="12">
-      <coord x="-8" y="-6" z="0" />
+      <coord x="2" y="-6" z="0" />
       <exit direction="east" target="59249"/>
       <exit direction="west" target="59247"/>
    </room>
    <room id="59108" area="183" title="Clanmark Helms" environment="9">
-      <coord x="1" y="5" z="0" />
+      <coord x="11" y="5" z="0" />
       <exit direction="north" target="59227" door="1"/>
    </room>
    <room id="59213" area="183" title="South Greenwarden Row" environment="12">
-      <coord x="9" y="-1" z="0" />
-      <exit direction="north" target="59211"/>
+      <coord x="19" y="-1" z="0" />
       <exit direction="south" target="59270"/>
+      <exit direction="north" target="59211"/>
    </room>
    <room id="59217" area="183" title="North Greenwarden Row" environment="12">
-      <coord x="9" y="5" z="0" />
-      <exit direction="north" target="59218"/>
+      <coord x="19" y="5" z="0" />
       <exit direction="south" target="59216"/>
+      <exit direction="north" target="59218"/>
    </room>
    <room id="59178" area="183" title="Inside a building" environment="9">
-      <coord x="5" y="5" z="0" />
+      <coord x="15" y="5" z="0" />
       <exit direction="north" target="59222" door="1"/>
    </room>
    <room id="59176" area="183" title="Mossfoot Boots" environment="9">
-      <coord x="-8" y="-3" z="0" />
+      <coord x="2" y="-3" z="0" />
       <exit direction="west" target="59244" door="1"/>
    </room>
    <room id="59206" area="183" title="North Stillbrook Row" environment="12">
-      <coord x="3" y="1" z="0" />
-      <exit direction="north" target="59271"/>
+      <coord x="13" y="1" z="0" />
       <exit direction="south" target="59204"/>
+      <exit direction="north" target="59271"/>
    </room>
    <room id="59158" area="183" title="Inside a building" environment="9">
-      <coord x="-7" y="-5" z="0" />
+      <coord x="3" y="-5" z="0" />
       <exit direction="south" target="59249" door="1"/>
    </room>
    <room id="59204" area="183" title="Crossing of Fernshade Walk and Stillbrook Row" environment="12">
-      <coord x="3" y="0" z="0" />
+      <coord x="13" y="0" z="0" />
       <exit direction="east" target="59205"/>
       <exit direction="west" target="59203"/>
       <exit direction="north" target="59206"/>
       <exit direction="south" target="59085"/>
    </room>
    <room id="59279" area="183" title="South Elderbough Row" environment="12">
-      <coord x="-3" y="-4" z="0" />
-      <exit direction="north" target="59280"/>
+      <coord x="7" y="-4" z="0" />
       <exit direction="south" target="59255"/>
+      <exit direction="north" target="59280"/>
    </room>
    <room id="59205" area="183" title="East Fernshade Walk" environment="12">
-      <coord x="4" y="0" z="0" />
+      <coord x="14" y="0" z="0" />
       <exit direction="east" target="59207"/>
       <exit direction="west" target="59204"/>
    </room>
    <room id="59256" area="183" title="West Clanhearth Walk" environment="12">
-      <coord x="-1" y="-6" z="0" />
+      <coord x="9" y="-6" z="0" />
       <exit direction="east" target="59257"/>
       <exit direction="west" target="59254"/>
       <exit direction="north" target="59149" door="1"/>
    </room>
    <room id="59250" area="183" title="West Clanhearth Walk" environment="12">
-      <coord x="-6" y="-6" z="0" />
+      <coord x="4" y="-6" z="0" />
       <exit direction="east" target="59251"/>
       <exit direction="west" target="59249"/>
    </room>
    <room id="59203" area="183" title="East Fernshade Walk" environment="12">
-      <coord x="2" y="0" z="0" />
+      <coord x="12" y="0" z="0" />
       <exit direction="east" target="59204"/>
       <exit direction="west" target="59189"/>
    </room>
    <room id="59221" area="183" title="East Oakheart Walk" environment="12">
-      <coord x="6" y="6" z="0" />
+      <coord x="16" y="6" z="0" />
       <exit direction="east" target="59220"/>
       <exit direction="west" target="59222"/>
    </room>
    <room id="59212" area="183" title="North Greenwarden Row" environment="12">
-      <coord x="9" y="1" z="0" />
-      <exit direction="north" target="59214"/>
+      <coord x="19" y="1" z="0" />
       <exit direction="south" target="59211"/>
+      <exit direction="north" target="59214"/>
    </room>
    <room id="59271" area="183" title="North Stillbrook Row" environment="12">
-      <coord x="3" y="2" z="0" />
-      <exit direction="north" target="59272"/>
+      <coord x="13" y="2" z="0" />
       <exit direction="south" target="59206"/>
+      <exit direction="north" target="59272"/>
    </room>
    <room id="59220" area="183" title="East Oakheart Walk" environment="12">
-      <coord x="7" y="6" z="0" />
+      <coord x="17" y="6" z="0" />
       <exit direction="east" target="59219"/>
       <exit direction="west" target="59221"/>
       <exit direction="south" target="59181" door="1"/>
    </room>
    <room id="59155" area="183" title="Inside a building" environment="9">
-      <coord x="-5" y="-5" z="0" />
+      <coord x="5" y="-5" z="0" />
       <exit direction="south" target="59251" door="1"/>
    </room>
    <room id="59080" area="183" title="Inside a building" environment="9">
-      <coord x="1" y="-1" z="0" />
+      <coord x="11" y="-1" z="0" />
       <exit direction="north" target="59189" door="1"/>
    </room>
    <room id="59120" area="183" title="Elderbough Bows" environment="9">
-      <coord x="5" y="1" z="0" />
+      <coord x="15" y="1" z="0" />
       <exit direction="south" target="59207" door="1"/>
    </room>
    <room id="59124" area="183" title="Inside a building" environment="9">
-      <coord x="7" y="1" z="0" />
+      <coord x="17" y="1" z="0" />
       <exit direction="south" target="59209" door="1"/>
    </room>
    <room id="59218" area="183" title="Crossing of Oakheart Walk and Greenwarden Row" environment="12">
-      <coord x="9" y="6" z="0" />
+      <coord x="19" y="6" z="0" />
       <exit direction="west" target="59219"/>
       <exit direction="south" target="59217"/>
    </room>
    <room id="59181" area="183" title="Inside a building" environment="9">
-      <coord x="7" y="5" z="0" />
+      <coord x="17" y="5" z="0" />
       <exit direction="north" target="59220" door="1"/>
    </room>
    <room id="59187" area="183" title="East Fernshade Walk" environment="12">
-      <coord x="0" y="0" z="0" />
+      <coord x="10" y="0" z="0" />
       <exit direction="east" target="59189"/>
       <exit direction="west" target="59188"/>
    </room>
    <room id="59215" area="183" title="North Greenwarden Row" environment="12">
-      <coord x="9" y="3" z="0" />
+      <coord x="19" y="3" z="0" />
       <exit direction="west" target="59167" door="1"/>
       <exit direction="north" target="59216"/>
       <exit direction="south" target="59214"/>
    </room>
    <room id="59209" area="183" title="East Fernshade Walk" environment="12">
-      <coord x="7" y="0" z="0" />
+      <coord x="17" y="0" z="0" />
       <exit direction="east" target="59210"/>
       <exit direction="west" target="59208"/>
-      <exit direction="north" target="59124" door="1"/>
       <exit direction="south" target="59123" door="1"/>
+      <exit direction="north" target="59124" door="1"/>
    </room>
    <room id="59162" area="183" title="Stillbrook Blades" environment="9">
-      <coord x="-4" y="-3" z="0" />
+      <coord x="6" y="-3" z="0" />
       <exit direction="east" target="59280" door="1"/>
    </room>
    <room id="59255" area="183" title="South Elderbough Row" environment="12">
-      <coord x="-3" y="-5" z="0" />
-      <exit direction="north" target="59279"/>
+      <coord x="7" y="-5" z="0" />
       <exit direction="south" target="59253"/>
+      <exit direction="north" target="59279"/>
    </room>
    <room id="59163" area="183" title="Inside a building" environment="9">
-      <coord x="-2" y="-3" z="0" />
+      <coord x="8" y="-3" z="0" />
       <exit direction="west" target="59280" door="1"/>
    </room>
    <room id="59207" area="183" title="East Fernshade Walk" environment="12">
-      <coord x="5" y="0" z="0" />
+      <coord x="15" y="0" z="0" />
       <exit direction="east" target="59208"/>
       <exit direction="west" target="59205"/>
-      <exit direction="north" target="59120" door="1"/>
       <exit direction="south" target="59119" door="1"/>
+      <exit direction="north" target="59120" door="1"/>
    </room>
    <room id="59246" area="183" title="South Mossback Row" environment="12">
-      <coord x="-9" y="-5" z="0" />
-      <exit direction="north" target="59245"/>
+      <coord x="1" y="-5" z="0" />
       <exit direction="south" target="59247"/>
+      <exit direction="north" target="59245"/>
    </room>
    <room id="59211" area="183" title="Crossing of Fernshade Walk and Greenwarden Row" environment="12">
-      <coord x="9" y="0" z="0" />
+      <coord x="19" y="0" z="0" />
       <exit direction="west" target="59210"/>
-      <exit direction="north" target="59212"/>
       <exit direction="south" target="59213"/>
+      <exit direction="north" target="59212"/>
    </room>
    <room id="59085" area="183" title="South Stillbrook Row" environment="12">
-      <coord x="3" y="-1" z="0" />
-      <exit direction="north" target="59204"/>
+      <coord x="13" y="-1" z="0" />
       <exit direction="south" target="59274"/>
+      <exit direction="north" target="59204"/>
    </room>
    <room id="59251" area="183" title="West Clanhearth Walk" environment="12">
-      <coord x="-5" y="-6" z="0" />
+      <coord x="5" y="-6" z="0" />
       <exit direction="east" target="59252"/>
       <exit direction="west" target="59250"/>
       <exit direction="north" target="59155" door="1"/>
    </room>
    <room id="59272" area="183" title="North Stillbrook Row" environment="12">
-      <coord x="3" y="3" z="0" />
-      <exit direction="east" target="59185" door="1"/>
+      <coord x="13" y="3" z="0" />
       <exit direction="west" target="59184" door="1"/>
+      <exit direction="east" target="59185" door="1"/>
       <exit direction="north" target="59273"/>
       <exit direction="south" target="59271"/>
    </room>
    <room id="59081" area="183" title="Linden Shields" environment="9">
-      <coord x="1" y="1" z="0" />
+      <coord x="11" y="1" z="0" />
       <exit direction="south" target="59189" door="1"/>
    </room>
    <room id="59253" area="183" title="Crossing of Clanhearth Walk and Elderbough Row" environment="12">
-      <coord x="-3" y="-6" z="0" />
-      <exit direction="east" target="59254"/>
+      <coord x="7" y="-6" z="0" />
       <exit direction="west" target="59252"/>
+      <exit direction="east" target="59254"/>
       <exit direction="north" target="59255"/>
    </room>
    <room id="59189" area="183" title="East Fernshade Walk" environment="12">
-      <coord x="1" y="0" z="0" />
+      <coord x="11" y="0" z="0" />
       <exit direction="east" target="59203"/>
       <exit direction="west" target="59187"/>
-      <exit direction="north" target="59081" door="1"/>
       <exit direction="south" target="59080" door="1"/>
+      <exit direction="north" target="59081" door="1"/>
    </room>
    <room id="59123" area="183" title="Broadhand Gauntlets" environment="9">
-      <coord x="7" y="-1" z="0" />
+      <coord x="17" y="-1" z="0" />
       <exit direction="north" target="59209" door="1"/>
    </room>
    <room id="59149" area="183" title="Inside a building" environment="9">
-      <coord x="-1" y="-5" z="0" />
+      <coord x="9" y="-5" z="0" />
       <exit direction="south" target="59256" door="1"/>
    </room>
    <room id="59223" area="183" title="East Oakheart Walk" environment="12">
-      <coord x="4" y="6" z="0" />
+      <coord x="14" y="6" z="0" />
       <exit direction="east" target="59222"/>
       <exit direction="west" target="59224"/>
    </room>
    <room id="59228" area="183" title="East Oakheart Walk" environment="12">
-      <coord x="0" y="6" z="0" />
+      <coord x="10" y="6" z="0" />
       <exit direction="east" target="59227"/>
       <exit direction="west" target="59229"/>
    </room>
    <room id="59119" area="183" title="Fernshade Cloaks" environment="9">
-      <coord x="5" y="-1" z="0" />
+      <coord x="15" y="-1" z="0" />
       <exit direction="north" target="59207" door="1"/>
    </room>
    <room id="59224" area="183" title="Crossing of Oakheart Walk and Stillbrook Row" environment="12">
-      <coord x="3" y="6" z="0" />
+      <coord x="13" y="6" z="0" />
       <exit direction="east" target="59223"/>
       <exit direction="west" target="59225"/>
       <exit direction="south" target="59226"/>
    </room>
    <room id="59210" area="183" title="East Fernshade Walk" environment="12">
-      <coord x="8" y="0" z="0" />
+      <coord x="18" y="0" z="0" />
       <exit direction="east" target="59211"/>
       <exit direction="west" target="59209"/>
    </room>
    <room id="59273" area="183" title="North Stillbrook Row" environment="12">
-      <coord x="3" y="4" z="0" />
-      <exit direction="north" target="59226"/>
+      <coord x="13" y="4" z="0" />
       <exit direction="south" target="59272"/>
+      <exit direction="north" target="59226"/>
    </room>
    <room id="59208" area="183" title="East Fernshade Walk" environment="12">
-      <coord x="6" y="0" z="0" />
+      <coord x="16" y="0" z="0" />
       <exit direction="east" target="59209"/>
       <exit direction="west" target="59207"/>
    </room>
    <room id="59219" area="183" title="East Oakheart Walk" environment="12">
-      <coord x="8" y="6" z="0" />
+      <coord x="18" y="6" z="0" />
       <exit direction="east" target="59218"/>
       <exit direction="west" target="59220"/>
    </room>
    <room id="59184" area="183" title="Hearthside Axe Forge" environment="9">
-      <coord x="2" y="3" z="0" />
+      <coord x="12" y="3" z="0" />
       <exit direction="east" target="59272" door="1"/>
    </room>
    <room id="59280" area="183" title="South Elderbough Row" environment="12">
-      <coord x="-3" y="-3" z="0" />
-      <exit direction="east" target="59163" door="1"/>
+      <coord x="7" y="-3" z="0" />
       <exit direction="west" target="59162" door="1"/>
+      <exit direction="east" target="59163" door="1"/>
       <exit direction="north" target="59281"/>
       <exit direction="south" target="59279"/>
    </room>
    <room id="59222" area="183" title="East Oakheart Walk" environment="12">
-      <coord x="5" y="6" z="0" />
+      <coord x="15" y="6" z="0" />
       <exit direction="east" target="59221"/>
       <exit direction="west" target="59223"/>
       <exit direction="south" target="59178" door="1"/>
    </room>
    <room id="59214" area="183" title="North Greenwarden Row" environment="12">
-      <coord x="9" y="2" z="0" />
-      <exit direction="north" target="59215"/>
+      <coord x="19" y="2" z="0" />
       <exit direction="south" target="59212"/>
+      <exit direction="north" target="59215"/>
    </room>
    <room id="59247" area="183" title="Crossing of Clanhearth Walk and Mossback Row" environment="12">
-      <coord x="-9" y="-6" z="0" />
+      <coord x="1" y="-6" z="0" />
       <exit direction="east" target="59248"/>
       <exit direction="north" target="59246"/>
    </room>
    <room id="59259" area="183" title="East Clanhearth Walk" environment="12">
-      <coord x="2" y="-6" z="0" />
+      <coord x="12" y="-6" z="0" />
       <exit direction="east" target="59260"/>
       <exit direction="west" target="59258"/>
    </room>
    <room id="59131" area="183" title="Inside a building" environment="9">
-      <coord x="8" y="-3" z="0" />
+      <coord x="18" y="-3" z="0" />
       <exit direction="east" target="59269" door="1"/>
    </room>
    <room id="59263" area="183" title="East Clanhearth Walk" environment="12">
-      <coord x="6" y="-6" z="0" />
+      <coord x="16" y="-6" z="0" />
       <exit direction="east" target="59264"/>
       <exit direction="west" target="59262"/>
    </room>
    <room id="59261" area="183" title="East Clanhearth Walk" environment="12">
-      <coord x="4" y="-6" z="0" />
+      <coord x="14" y="-6" z="0" />
       <exit direction="east" target="59262"/>
       <exit direction="west" target="59260"/>
    </room>
    <room id="59257" area="183" title="East Clanhearth Walk" environment="12">
-      <coord x="0" y="-6" z="0" />
+      <coord x="10" y="-6" z="0" />
       <exit direction="east" target="59258"/>
       <exit direction="west" target="59256"/>
    </room>
    <room id="59267" area="183" title="South Greenwarden Row" environment="12">
-      <coord x="9" y="-5" z="0" />
-      <exit direction="north" target="59268"/>
+      <coord x="19" y="-5" z="0" />
       <exit direction="south" target="59266"/>
+      <exit direction="north" target="59268"/>
    </room>
    <room id="59146" area="183" title="Inside a building" environment="9">
-      <coord x="1" y="-5" z="0" />
+      <coord x="11" y="-5" z="0" />
       <exit direction="south" target="59258" door="1"/>
    </room>
    <room id="59277" area="183" title="Riverstone Jeweler" environment="9">
-      <coord x="4" y="-3" z="0" />
+      <coord x="14" y="-3" z="0" />
       <exit direction="west" target="59275" door="1"/>
    </room>
    <room id="59275" area="183" title="South Stillbrook Row" environment="12">
-      <coord x="3" y="-3" z="0" />
-      <exit direction="east" target="59277" door="1"/>
+      <coord x="13" y="-3" z="0" />
       <exit direction="west" target="59276" door="1"/>
+      <exit direction="east" target="59277" door="1"/>
       <exit direction="north" target="59274"/>
       <exit direction="south" target="59278"/>
    </room>
    <room id="59268" area="183" title="South Greenwarden Row" environment="12">
-      <coord x="9" y="-4" z="0" />
-      <exit direction="north" target="59269"/>
+      <coord x="19" y="-4" z="0" />
       <exit direction="south" target="59267"/>
+      <exit direction="north" target="59269"/>
    </room>
    <room id="59137" area="183" title="Oakbark Armory" environment="9">
-      <coord x="7" y="-5" z="0" />
+      <coord x="17" y="-5" z="0" />
       <exit direction="south" target="59264" door="1"/>
    </room>
    <room id="59260" area="183" title="Crossing of Clanhearth Walk and Stillbrook Row" environment="12">
-      <coord x="3" y="-6" z="0" />
-      <exit direction="east" target="59261"/>
+      <coord x="13" y="-6" z="0" />
       <exit direction="west" target="59259"/>
+      <exit direction="east" target="59261"/>
       <exit direction="north" target="59144"/>
    </room>
    <room id="59144" area="183" title="South Stillbrook Row" environment="12">
-      <coord x="3" y="-5" z="0" />
-      <exit direction="north" target="59278"/>
+      <coord x="13" y="-5" z="0" />
       <exit direction="south" target="59260"/>
+      <exit direction="north" target="59278"/>
    </room>
    <room id="59262" area="183" title="East Clanhearth Walk" environment="12">
-      <coord x="5" y="-6" z="0" />
+      <coord x="15" y="-6" z="0" />
       <exit direction="east" target="59263"/>
       <exit direction="west" target="59261"/>
       <exit direction="north" target="59140" door="1"/>
    </room>
    <room id="59278" area="183" title="South Stillbrook Row" environment="12">
-      <coord x="3" y="-4" z="0" />
-      <exit direction="north" target="59275"/>
+      <coord x="13" y="-4" z="0" />
       <exit direction="south" target="59144"/>
+      <exit direction="north" target="59275"/>
    </room>
    <room id="59258" area="183" title="East Clanhearth Walk" environment="12">
-      <coord x="1" y="-6" z="0" />
+      <coord x="11" y="-6" z="0" />
       <exit direction="east" target="59259"/>
       <exit direction="west" target="59257"/>
       <exit direction="north" target="59146" door="1"/>
    </room>
    <room id="59140" area="183" title="Inside a building" environment="9">
-      <coord x="5" y="-5" z="0" />
+      <coord x="15" y="-5" z="0" />
       <exit direction="south" target="59262" door="1"/>
    </room>
    <room id="59276" area="183" title="Inside a building" environment="9">
-      <coord x="2" y="-3" z="0" />
+      <coord x="12" y="-3" z="0" />
       <exit direction="east" target="59275" door="1"/>
    </room>
    <room id="59265" area="183" title="East Clanhearth Walk" environment="12">
-      <coord x="8" y="-6" z="0" />
+      <coord x="18" y="-6" z="0" />
       <exit direction="east" target="59266"/>
       <exit direction="west" target="59264"/>
    </room>
    <room id="59266" area="183" title="Crossing of Clanhearth Walk and Greenwarden Row" environment="12">
-      <coord x="9" y="-6" z="0" />
+      <coord x="19" y="-6" z="0" />
       <exit direction="west" target="59265"/>
       <exit direction="north" target="59267"/>
    </room>
    <room id="59264" area="183" title="East Clanhearth Walk" environment="12">
-      <coord x="7" y="-6" z="0" />
+      <coord x="17" y="-6" z="0" />
       <exit direction="east" target="59265"/>
       <exit direction="west" target="59263"/>
       <exit direction="north" target="59137" door="1"/>
    </room>
    <room id="59269" area="183" title="South Greenwarden Row" environment="12">
-      <coord x="9" y="-3" z="0" />
+      <coord x="19" y="-3" z="0" />
       <exit direction="west" target="59131" door="1"/>
       <exit direction="north" target="59270"/>
       <exit direction="south" target="59268"/>
@@ -183611,6 +183843,11 @@
       <coord x="2" y="-3" z="0" />
       <exit direction="east" target="54083" door="1"/>
    </room>
+   <room id="59291" area="184" title="West Silkfall Street" environment="12">
+      <coord x="-5" y="-1" z="0" />
+      <exit direction="east" target="59289"/>
+      <exit direction="west" target="59384"/>
+   </room>
    <room id="59289" area="184" title="West Silkfall Street" environment="12">
       <coord x="-4" y="-1" z="0" />
       <exit direction="east" target="59288"/>
@@ -183623,13 +183860,13 @@
    </room>
    <room id="59015" area="184" title="North Gate of Nightloom" environment="12">
       <coord x="0" y="0" z="0" />
-      <exit direction="north" target="59016"/>
       <exit direction="south" target="59039"/>
+      <exit direction="north" target="59016"/>
    </room>
    <room id="59296" area="184" title="North Matron Avenue" environment="12">
       <coord x="0" y="-4" z="0" />
-      <exit direction="east" target="59298" door="1"/>
       <exit direction="west" target="59297" door="1"/>
+      <exit direction="east" target="59298" door="1"/>
       <exit direction="north" target="59285"/>
       <exit direction="south" target="59299"/>
    </room>
@@ -183646,6 +183883,11 @@
       <exit direction="east" target="59292"/>
       <exit direction="west" target="59039"/>
    </room>
+   <room id="59300" area="184" title="North Matron Avenue" environment="12">
+      <coord x="0" y="-6" z="0" />
+      <exit direction="south" target="59433"/>
+      <exit direction="north" target="59299"/>
+   </room>
    <room id="59041" area="184" title="West Silkfall Street" environment="12">
       <coord x="-1" y="-1" z="0" />
       <exit direction="east" target="59039"/>
@@ -183657,8 +183899,8 @@
    </room>
    <room id="59285" area="184" title="North Matron Avenue" environment="12">
       <coord x="0" y="-3" z="0" />
-      <exit direction="north" target="59042"/>
       <exit direction="south" target="59296"/>
+      <exit direction="north" target="59042"/>
    </room>
    <room id="59293" area="184" title="House of Shadowsilk" environment="9">
       <coord x="2" y="-2" z="0" />
@@ -183672,8 +183914,8 @@
    </room>
    <room id="59299" area="184" title="North Matron Avenue" environment="12">
       <coord x="0" y="-5" z="0" />
-      <exit direction="north" target="59296"/>
       <exit direction="south" target="59300"/>
+      <exit direction="north" target="59296"/>
    </room>
    <room id="59286" area="184" title="West Silkfall Street" environment="12">
       <coord x="-2" y="-1" z="0" />
@@ -183698,10 +183940,1104 @@
       <exit direction="north" target="59015"/>
       <exit direction="south" target="59042"/>
    </room>
+   <room id="59295" area="184" title="East Silkfall Street" environment="12">
+      <coord x="4" y="-1" z="0" />
+      <exit direction="east" target="59386"/>
+      <exit direction="west" target="59294"/>
+   </room>
    <room id="59042" area="184" title="North Matron Avenue" environment="12">
       <coord x="0" y="-2" z="0" />
-      <exit direction="north" target="59039"/>
       <exit direction="south" target="59285"/>
+      <exit direction="north" target="59039"/>
+   </room>
+   <room id="59567" area="184" title="South Spinneret Avenue" environment="12">
+      <coord x="-6" y="-18" z="0" />
+      <exit direction="south" target="59576"/>
+      <exit direction="north" target="59556"/>
+   </room>
+   <room id="59565" area="184" title="South Veil Avenue" environment="12">
+      <coord x="12" y="-17" z="0" />
+      <exit direction="south" target="59570"/>
+      <exit direction="north" target="59552"/>
+   </room>
+   <room id="59443" area="184" title="Crossing of Widow Street and Veil Avenue" environment="12">
+      <coord x="12" y="-7" z="0" />
+      <exit direction="west" target="59459"/>
+      <exit direction="south" target="59460"/>
+      <exit direction="north" target="59422"/>
+   </room>
+   <room id="59594" area="184" title="West Shuttle Street" environment="12">
+      <coord x="-7" y="-19" z="0" />
+      <exit direction="east" target="59576"/>
+      <exit direction="west" target="59575"/>
+   </room>
+   <room id="59474" area="184" title="South Warp Avenue" environment="12">
+      <coord x="-12" y="-10" z="0" />
+      <exit direction="south" target="59479"/>
+      <exit direction="north" target="59461"/>
+   </room>
+   <room id="59501" area="184" title="West Gloamthread Street" environment="12">
+      <coord x="-8" y="-13" z="0" />
+      <exit direction="east" target="59521"/>
+      <exit direction="west" target="59520"/>
+   </room>
+   <room id="59411" area="184" title="The Long Reach" environment="9">
+      <coord x="-7" y="-4" z="0" />
+      <exit direction="east" target="59406"/>
+   </room>
+   <room id="59388" area="184" title="East Silkfall Street" environment="12">
+      <coord x="7" y="-1" z="0" />
+      <exit direction="east" target="59390"/>
+      <exit direction="west" target="59387"/>
+   </room>
+   <room id="59457" area="184" title="North Nightglass Avenue" environment="12">
+      <coord x="6" y="-8" z="0" />
+      <exit direction="south" target="59470"/>
+      <exit direction="north" target="59438"/>
+   </room>
+   <room id="59582" area="184" title="Inside a building" environment="9">
+      <coord x="2" y="-18" z="0" />
+      <exit direction="south" target="59583"/>
+   </room>
+   <room id="59496" area="184" title="South Veil Avenue" environment="12">
+      <coord x="12" y="-12" z="0" />
+      <exit direction="south" target="59517"/>
+      <exit direction="north" target="59491"/>
+   </room>
+   <room id="59503" area="184" title="The Flanged Rod" environment="9">
+      <coord x="-4" y="-12" z="0" />
+      <exit direction="south" target="59504"/>
+   </room>
+   <room id="59379" area="184" title="West Silkfall Street" environment="12">
+      <coord x="-11" y="-1" z="0" />
+      <exit direction="east" target="59380"/>
+      <exit direction="west" target="59377"/>
+   </room>
+   <room id="59529" area="184" title="East Gloamthread Street" environment="12">
+      <coord x="5" y="-13" z="0" />
+      <exit direction="east" target="59512"/>
+      <exit direction="west" target="59511"/>
+   </room>
+   <room id="59393" area="184" title="East Silkfall Street" environment="12">
+      <coord x="11" y="-1" z="0" />
+      <exit direction="east" target="59394"/>
+      <exit direction="west" target="59392"/>
+   </room>
+   <room id="59459" area="184" title="East Widow Street" environment="12">
+      <coord x="11" y="-7" z="0" />
+      <exit direction="east" target="59443"/>
+      <exit direction="west" target="59442"/>
+   </room>
+   <room id="59596" area="184" title="West Shuttle Street" environment="12">
+      <coord x="-3" y="-19" z="0" />
+      <exit direction="east" target="59580"/>
+      <exit direction="west" target="59578"/>
+   </room>
+   <room id="59513" area="184" title="Inside a building" environment="9">
+      <coord x="8" y="-12" z="0" />
+      <exit direction="south" target="59514"/>
+   </room>
+   <room id="59421" area="184" title="North Nightglass Avenue" environment="12">
+      <coord x="6" y="-6" z="0" />
+      <exit direction="south" target="59438"/>
+      <exit direction="north" target="59415"/>
+   </room>
+   <room id="59427" area="184" title="West Widow Street" environment="12">
+      <coord x="-8" y="-7" z="0" />
+      <exit direction="east" target="59447"/>
+      <exit direction="west" target="59446"/>
+   </room>
+   <room id="59381" area="184" title="West Silkfall Street" environment="12">
+      <coord x="-9" y="-1" z="0" />
+      <exit direction="east" target="59382"/>
+      <exit direction="west" target="59380"/>
+   </room>
+   <room id="59531" area="184" title="South Nightglass Avenue" environment="12">
+      <coord x="6" y="-14" z="0" />
+      <exit direction="south" target="59544"/>
+      <exit direction="north" target="59512"/>
+   </room>
+   <room id="59389" area="184" title="North Nightglass Avenue" environment="12">
+      <coord x="6" y="-2" z="0" />
+      <exit direction="south" target="59401"/>
+      <exit direction="north" target="59387"/>
+   </room>
+   <room id="59476" area="184" title="South Matron Avenue" environment="12">
+      <coord x="0" y="-10" z="0" />
+      <exit direction="south" target="59485"/>
+      <exit direction="north" target="59467"/>
+   </room>
+   <room id="59586" area="184" title="Crossing of Shuttle Street and Nightglass Avenue" environment="12">
+      <coord x="6" y="-19" z="0" />
+      <exit direction="west" target="59600"/>
+      <exit direction="east" target="59601"/>
+      <exit direction="north" target="59569"/>
+   </room>
+   <room id="59519" area="184" title="South Warp Avenue" environment="12">
+      <coord x="-12" y="-14" z="0" />
+      <exit direction="south" target="59535"/>
+      <exit direction="north" target="59497"/>
+   </room>
+   <room id="59432" area="184" title="West Widow Street" environment="12">
+      <coord x="-2" y="-7" z="0" />
+      <exit direction="east" target="59451"/>
+      <exit direction="west" target="59450"/>
+   </room>
+   <room id="59460" area="184" title="North Veil Avenue" environment="12">
+      <coord x="12" y="-8" z="0" />
+      <exit direction="south" target="59473"/>
+      <exit direction="north" target="59443"/>
+   </room>
+   <room id="59477" area="184" title="South Nightglass Avenue" environment="12">
+      <coord x="6" y="-10" z="0" />
+      <exit direction="south" target="59488"/>
+      <exit direction="north" target="59470"/>
+   </room>
+   <room id="59553" area="184" title="South Warp Avenue" environment="12">
+      <coord x="-12" y="-17" z="0" />
+      <exit direction="south" target="59566"/>
+      <exit direction="north" target="59548"/>
+   </room>
+   <room id="59541" area="184" title="South Matron Avenue" environment="12">
+      <coord x="0" y="-15" z="0" />
+      <exit direction="south" target="59550"/>
+      <exit direction="north" target="59527"/>
+   </room>
+   <room id="59522" area="184" title="West Gloamthread Street" environment="12">
+      <coord x="-5" y="-13" z="0" />
+      <exit direction="east" target="59504"/>
+      <exit direction="west" target="59502"/>
+   </room>
+   <room id="59402" area="184" title="Zaureth's Crossbows" environment="9">
+      <coord x="8" y="-2" z="0" />
+      <exit direction="north" target="59390"/>
+   </room>
+   <room id="59573" area="184" title="West Shuttle Street" environment="12">
+      <coord x="-10" y="-19" z="0" />
+      <exit direction="east" target="59593"/>
+      <exit direction="west" target="59592"/>
+   </room>
+   <room id="59534" area="184" title="South Veil Avenue" environment="12">
+      <coord x="12" y="-14" z="0" />
+      <exit direction="south" target="59547"/>
+      <exit direction="north" target="59517"/>
+   </room>
+   <room id="59475" area="184" title="South Spinneret Avenue" environment="12">
+      <coord x="-6" y="-10" z="0" />
+      <exit direction="south" target="59482"/>
+      <exit direction="north" target="59464"/>
+   </room>
+   <room id="59550" area="184" title="South Matron Avenue" environment="12">
+      <coord x="0" y="-16" z="0" />
+      <exit direction="south" target="59559"/>
+      <exit direction="north" target="59541"/>
+   </room>
+   <room id="59536" area="184" title="Inside a building" environment="9">
+      <coord x="-10" y="-14" z="0" />
+      <exit direction="north" target="59499"/>
+   </room>
+   <room id="59424" area="184" title="Inside a building" environment="9">
+      <coord x="-10" y="-6" z="0" />
+      <exit direction="south" target="59425"/>
+   </room>
+   <room id="59470" area="184" title="North Nightglass Avenue" environment="12">
+      <coord x="6" y="-9" z="0" />
+      <exit direction="south" target="59477"/>
+      <exit direction="north" target="59457"/>
+   </room>
+   <room id="59415" area="184" title="North Nightglass Avenue" environment="12">
+      <coord x="6" y="-5" z="0" />
+      <exit direction="south" target="59421"/>
+      <exit direction="north" target="59407"/>
+   </room>
+   <room id="59545" area="184" title="Draevin's Dark Gems" environment="9">
+      <coord x="8" y="-14" z="0" />
+      <exit direction="north" target="59514"/>
+   </room>
+   <room id="59418" area="184" title="North Veil Avenue" environment="12">
+      <coord x="12" y="-5" z="0" />
+      <exit direction="south" target="59422"/>
+      <exit direction="north" target="59408"/>
+   </room>
+   <room id="59471" area="184" title="Inside a building" environment="9">
+      <coord x="8" y="-8" z="0" />
+      <exit direction="north" target="59440"/>
+   </room>
+   <room id="59380" area="184" title="West Silkfall Street" environment="12">
+      <coord x="-10" y="-1" z="0" />
+      <exit direction="east" target="59381"/>
+      <exit direction="west" target="59379"/>
+   </room>
+   <room id="59384" area="184" title="Crossing of Silkfall Street and Spinneret Avenue" environment="12">
+      <coord x="-6" y="-1" z="0" />
+      <exit direction="east" target="59291"/>
+      <exit direction="west" target="59383"/>
+      <exit direction="south" target="59385"/>
+   </room>
+   <room id="59453" area="184" title="North Matron Avenue" environment="12">
+      <coord x="0" y="-8" z="0" />
+      <exit direction="south" target="59467"/>
+      <exit direction="north" target="59433"/>
+   </room>
+   <room id="59454" area="184" title="East Widow Street" environment="12">
+      <coord x="3" y="-7" z="0" />
+      <exit direction="east" target="59437"/>
+      <exit direction="west" target="59435"/>
+   </room>
+   <room id="59593" area="184" title="West Shuttle Street" environment="12">
+      <coord x="-9" y="-19" z="0" />
+      <exit direction="east" target="59575"/>
+      <exit direction="west" target="59573"/>
+   </room>
+   <room id="59588" area="184" title="East Shuttle Street" environment="12">
+      <coord x="8" y="-19" z="0" />
+      <exit direction="east" target="59602"/>
+      <exit direction="west" target="59601"/>
+   </room>
+   <room id="59439" area="184" title="Inside a building" environment="9">
+      <coord x="8" y="-6" z="0" />
+      <exit direction="south" target="59440"/>
+   </room>
+   <room id="59409" area="184" title="North Warp Avenue" environment="12">
+      <coord x="-12" y="-5" z="0" />
+      <exit direction="south" target="59419"/>
+      <exit direction="north" target="59405"/>
+   </room>
+   <room id="59568" area="184" title="South Matron Avenue" environment="12">
+      <coord x="0" y="-18" z="0" />
+      <exit direction="south" target="59581"/>
+      <exit direction="north" target="59559"/>
+   </room>
+   <room id="59559" area="184" title="South Matron Avenue" environment="12">
+      <coord x="0" y="-17" z="0" />
+      <exit direction="south" target="59568"/>
+      <exit direction="north" target="59550"/>
+   </room>
+   <room id="59538" area="184" title="South Spinneret Avenue" environment="12">
+      <coord x="-6" y="-15" z="0" />
+      <exit direction="south" target="59549"/>
+      <exit direction="north" target="59523"/>
+   </room>
+   <room id="59423" area="184" title="Crossing of Widow Street and Warp Avenue" environment="12">
+      <coord x="-12" y="-7" z="0" />
+      <exit direction="east" target="59444"/>
+      <exit direction="south" target="59445"/>
+      <exit direction="north" target="59419"/>
+   </room>
+   <room id="59577" area="184" title="Inside a building" environment="9">
+      <coord x="-4" y="-18" z="0" />
+      <exit direction="south" target="59578"/>
+   </room>
+   <room id="59517" area="184" title="Crossing of Gloamthread Street and Veil Avenue" environment="12">
+      <coord x="12" y="-13" z="0" />
+      <exit direction="west" target="59533"/>
+      <exit direction="south" target="59534"/>
+      <exit direction="north" target="59496"/>
+   </room>
+   <room id="59528" area="184" title="East Gloamthread Street" environment="12">
+      <coord x="3" y="-13" z="0" />
+      <exit direction="east" target="59511"/>
+      <exit direction="west" target="59509"/>
+   </room>
+   <room id="59469" area="184" title="The Spider's Ward" environment="9">
+      <coord x="4" y="-8" z="0" />
+      <exit direction="north" target="59437"/>
+   </room>
+   <room id="59417" area="184" title="Tzirik's Twin Blades" environment="9">
+      <coord x="11" y="-4" z="0" />
+      <exit direction="east" target="59408"/>
+   </room>
+   <room id="59401" area="184" title="North Nightglass Avenue" environment="12">
+      <coord x="6" y="-3" z="0" />
+      <exit direction="south" target="59407"/>
+      <exit direction="north" target="59389"/>
+   </room>
+   <room id="59403" area="184" title="Inside a building" environment="9">
+      <coord x="10" y="-2" z="0" />
+      <exit direction="north" target="59392"/>
+   </room>
+   <room id="59405" area="184" title="North Warp Avenue" environment="12">
+      <coord x="-12" y="-4" z="0" />
+      <exit direction="south" target="59409"/>
+      <exit direction="north" target="59396"/>
+   </room>
+   <room id="59461" area="184" title="North Warp Avenue" environment="12">
+      <coord x="-12" y="-9" z="0" />
+      <exit direction="south" target="59474"/>
+      <exit direction="north" target="59445"/>
+   </room>
+   <room id="59479" area="184" title="South Warp Avenue" environment="12">
+      <coord x="-12" y="-11" z="0" />
+      <exit direction="south" target="59492"/>
+      <exit direction="north" target="59474"/>
+   </room>
+   <room id="59399" area="184" title="North Spinneret Avenue" environment="12">
+      <coord x="-6" y="-3" z="0" />
+      <exit direction="south" target="59406"/>
+      <exit direction="north" target="59385"/>
+   </room>
+   <room id="59456" area="184" title="East Widow Street" environment="12">
+      <coord x="7" y="-7" z="0" />
+      <exit direction="east" target="59440"/>
+      <exit direction="west" target="59438"/>
+   </room>
+   <room id="59446" area="184" title="West Widow Street" environment="12">
+      <coord x="-9" y="-7" z="0" />
+      <exit direction="east" target="59427"/>
+      <exit direction="west" target="59425"/>
+   </room>
+   <room id="59603" area="184" title="East Shuttle Street" environment="12">
+      <coord x="11" y="-19" z="0" />
+      <exit direction="east" target="59591"/>
+      <exit direction="west" target="59590"/>
+   </room>
+   <room id="59512" area="184" title="Crossing of Gloamthread Street and Nightglass Avenue" environment="12">
+      <coord x="6" y="-13" z="0" />
+      <exit direction="east" target="59530"/>
+      <exit direction="west" target="59529"/>
+      <exit direction="north" target="59495"/>
+      <exit direction="south" target="59531"/>
+   </room>
+   <room id="59510" area="184" title="The Widow's Edge" environment="9">
+      <coord x="4" y="-12" z="0" />
+      <exit direction="south" target="59511"/>
+   </room>
+   <room id="59595" area="184" title="West Shuttle Street" environment="12">
+      <coord x="-5" y="-19" z="0" />
+      <exit direction="east" target="59578"/>
+      <exit direction="west" target="59576"/>
+   </room>
+   <room id="59539" area="184" title="Inside a building" environment="9">
+      <coord x="-4" y="-14" z="0" />
+      <exit direction="north" target="59504"/>
+   </room>
+   <room id="59385" area="184" title="North Spinneret Avenue" environment="12">
+      <coord x="-6" y="-2" z="0" />
+      <exit direction="south" target="59399"/>
+      <exit direction="north" target="59384"/>
+   </room>
+   <room id="59414" area="184" title="Zaureth's Crossbows" environment="9">
+      <coord x="5" y="-4" z="0" />
+      <exit direction="east" target="59407"/>
+   </room>
+   <room id="59481" area="184" title="The Widow's Edge" environment="9">
+      <coord x="-7" y="-10" z="0" />
+      <exit direction="east" target="59475"/>
+   </room>
+   <room id="59583" area="184" title="East Shuttle Street" environment="12">
+      <coord x="2" y="-19" z="0" />
+      <exit direction="east" target="59599"/>
+      <exit direction="west" target="59598"/>
+   </room>
+   <room id="59524" area="184" title="West Gloamthread Street" environment="12">
+      <coord x="-3" y="-13" z="0" />
+      <exit direction="east" target="59506"/>
+      <exit direction="west" target="59504"/>
+   </room>
+   <room id="59436" area="184" title="The Closed Hand" environment="9">
+      <coord x="4" y="-6" z="0" />
+      <exit direction="south" target="59437"/>
+   </room>
+   <room id="59486" area="184" title="Silent Tread" environment="9">
+      <coord x="1" y="-10" z="0" />
+      <exit direction="west" target="59476"/>
+   </room>
+   <room id="59601" area="184" title="East Shuttle Street" environment="12">
+      <coord x="7" y="-19" z="0" />
+      <exit direction="east" target="59588"/>
+      <exit direction="west" target="59586"/>
+   </room>
+   <room id="59426" area="184" title="Inside a building" environment="9">
+      <coord x="-8" y="-6" z="0" />
+      <exit direction="south" target="59427"/>
+   </room>
+   <room id="59408" area="184" title="North Veil Avenue" environment="12">
+      <coord x="12" y="-4" z="0" />
+      <exit direction="south" target="59418"/>
+      <exit direction="north" target="59404"/>
+   </room>
+   <room id="59579" area="184" title="Inside a building" environment="9">
+      <coord x="-2" y="-18" z="0" />
+      <exit direction="south" target="59580"/>
+   </room>
+   <room id="59386" area="184" title="East Silkfall Street" environment="12">
+      <coord x="5" y="-1" z="0" />
+      <exit direction="east" target="59387"/>
+      <exit direction="west" target="59295"/>
+   </room>
+   <room id="59452" area="184" title="East Widow Street" environment="12">
+      <coord x="1" y="-7" z="0" />
+      <exit direction="east" target="59435"/>
+      <exit direction="west" target="59433"/>
+   </room>
+   <room id="59584" area="184" title="Inside a building" environment="9">
+      <coord x="4" y="-18" z="0" />
+      <exit direction="south" target="59585"/>
+   </room>
+   <room id="59570" area="184" title="South Veil Avenue" environment="12">
+      <coord x="12" y="-18" z="0" />
+      <exit direction="south" target="59591"/>
+      <exit direction="north" target="59565"/>
+   </room>
+   <room id="59507" area="184" title="Crossing of Gloamthread Street and Matron Avenue" environment="12">
+      <coord x="0" y="-13" z="0" />
+      <exit direction="east" target="59526"/>
+      <exit direction="west" target="59525"/>
+      <exit direction="north" target="59494"/>
+      <exit direction="south" target="59527"/>
+   </room>
+   <room id="59491" area="184" title="South Veil Avenue" environment="12">
+      <coord x="12" y="-11" z="0" />
+      <exit direction="south" target="59496"/>
+      <exit direction="north" target="59478"/>
+   </room>
+   <room id="59498" area="184" title="Tzirik's Twin Blades" environment="9">
+      <coord x="-10" y="-12" z="0" />
+      <exit direction="south" target="59499"/>
+   </room>
+   <room id="59569" area="184" title="South Nightglass Avenue" environment="12">
+      <coord x="6" y="-18" z="0" />
+      <exit direction="south" target="59586"/>
+      <exit direction="north" target="59562"/>
+   </room>
+   <room id="59561" area="184" title="Inside a building" environment="9">
+      <coord x="5" y="-16" z="0" />
+      <exit direction="east" target="59551"/>
+   </room>
+   <room id="59547" area="184" title="South Veil Avenue" environment="12">
+      <coord x="12" y="-15" z="0" />
+      <exit direction="south" target="59552"/>
+      <exit direction="north" target="59534"/>
+   </room>
+   <room id="59532" area="184" title="East Gloamthread Street" environment="12">
+      <coord x="9" y="-13" z="0" />
+      <exit direction="east" target="59516"/>
+      <exit direction="west" target="59514"/>
+   </room>
+   <room id="59377" area="184" title="Crossing of Silkfall Street and Warp Avenue" environment="12">
+      <coord x="-12" y="-1" z="0" />
+      <exit direction="east" target="59379"/>
+      <exit direction="south" target="59378"/>
+   </room>
+   <room id="59468" area="184" title="The Long Reach" environment="9">
+      <coord x="2" y="-8" z="0" />
+      <exit direction="north" target="59435"/>
+   </room>
+   <room id="59576" area="184" title="Crossing of Shuttle Street and Spinneret Avenue" environment="12">
+      <coord x="-6" y="-19" z="0" />
+      <exit direction="west" target="59594"/>
+      <exit direction="east" target="59595"/>
+      <exit direction="north" target="59567"/>
+   </room>
+   <room id="59392" area="184" title="East Silkfall Street" environment="12">
+      <coord x="10" y="-1" z="0" />
+      <exit direction="east" target="59393"/>
+      <exit direction="west" target="59391"/>
+   </room>
+   <room id="59391" area="184" title="East Silkfall Street" environment="12">
+      <coord x="9" y="-1" z="0" />
+      <exit direction="east" target="59392"/>
+      <exit direction="west" target="59390"/>
+   </room>
+   <room id="59489" area="184" title="Inside a building" environment="9">
+      <coord x="7" y="-10" z="0" />
+      <exit direction="west" target="59477"/>
+   </room>
+   <room id="59497" area="184" title="Crossing of Gloamthread Street and Warp Avenue" environment="12">
+      <coord x="-12" y="-13" z="0" />
+      <exit direction="east" target="59518"/>
+      <exit direction="south" target="59519"/>
+      <exit direction="north" target="59492"/>
+   </room>
+   <room id="59590" area="184" title="East Shuttle Street" environment="12">
+      <coord x="10" y="-19" z="0" />
+      <exit direction="east" target="59603"/>
+      <exit direction="west" target="59602"/>
+   </room>
+   <room id="59587" area="184" title="Inside a building" environment="9">
+      <coord x="8" y="-18" z="0" />
+      <exit direction="south" target="59588"/>
+   </room>
+   <room id="59572" area="184" title="Inside a building" environment="9">
+      <coord x="-10" y="-18" z="0" />
+      <exit direction="south" target="59573"/>
+   </room>
+   <room id="59438" area="184" title="Crossing of Widow Street and Nightglass Avenue" environment="12">
+      <coord x="6" y="-7" z="0" />
+      <exit direction="east" target="59456"/>
+      <exit direction="west" target="59455"/>
+      <exit direction="north" target="59421"/>
+      <exit direction="south" target="59457"/>
+   </room>
+   <room id="59440" area="184" title="East Widow Street" environment="12">
+      <coord x="8" y="-7" z="0" />
+      <exit direction="east" target="59458"/>
+      <exit direction="west" target="59456"/>
+   </room>
+   <room id="59464" area="184" title="North Spinneret Avenue" environment="12">
+      <coord x="-6" y="-9" z="0" />
+      <exit direction="south" target="59475"/>
+      <exit direction="north" target="59449"/>
+   </room>
+   <room id="59492" area="184" title="South Warp Avenue" environment="12">
+      <coord x="-12" y="-12" z="0" />
+      <exit direction="south" target="59497"/>
+      <exit direction="north" target="59479"/>
+   </room>
+   <room id="59542" area="184" title="Inside a building" environment="9">
+      <coord x="2" y="-14" z="0" />
+      <exit direction="north" target="59509"/>
+   </room>
+   <room id="59382" area="184" title="West Silkfall Street" environment="12">
+      <coord x="-8" y="-1" z="0" />
+      <exit direction="east" target="59383"/>
+      <exit direction="west" target="59381"/>
+   </room>
+   <room id="59599" area="184" title="East Shuttle Street" environment="12">
+      <coord x="3" y="-19" z="0" />
+      <exit direction="east" target="59585"/>
+      <exit direction="west" target="59583"/>
+   </room>
+   <room id="59499" area="184" title="West Gloamthread Street" environment="12">
+      <coord x="-10" y="-13" z="0" />
+      <exit direction="east" target="59520"/>
+      <exit direction="west" target="59518"/>
+   </room>
+   <room id="59495" area="184" title="South Nightglass Avenue" environment="12">
+      <coord x="6" y="-12" z="0" />
+      <exit direction="south" target="59512"/>
+      <exit direction="north" target="59488"/>
+   </room>
+   <room id="59523" area="184" title="South Spinneret Avenue" environment="12">
+      <coord x="-6" y="-14" z="0" />
+      <exit direction="south" target="59538"/>
+      <exit direction="north" target="59502"/>
+   </room>
+   <room id="59449" area="184" title="North Spinneret Avenue" environment="12">
+      <coord x="-6" y="-8" z="0" />
+      <exit direction="south" target="59464"/>
+      <exit direction="north" target="59428"/>
+   </room>
+   <room id="59462" area="184" title="The Flanged Rod" environment="9">
+      <coord x="-10" y="-8" z="0" />
+      <exit direction="north" target="59425"/>
+   </room>
+   <room id="59447" area="184" title="West Widow Street" environment="12">
+      <coord x="-7" y="-7" z="0" />
+      <exit direction="east" target="59428"/>
+      <exit direction="west" target="59427"/>
+   </room>
+   <room id="59591" area="184" title="Crossing of Shuttle Street and Veil Avenue" environment="12">
+      <coord x="12" y="-19" z="0" />
+      <exit direction="west" target="59603"/>
+      <exit direction="north" target="59570"/>
+   </room>
+   <room id="59581" area="184" title="Crossing of Shuttle Street and Matron Avenue" environment="12">
+      <coord x="0" y="-19" z="0" />
+      <exit direction="west" target="59597"/>
+      <exit direction="east" target="59598"/>
+      <exit direction="north" target="59568"/>
+   </room>
+   <room id="59518" area="184" title="West Gloamthread Street" environment="12">
+      <coord x="-11" y="-13" z="0" />
+      <exit direction="east" target="59499"/>
+      <exit direction="west" target="59497"/>
+   </room>
+   <room id="59521" area="184" title="West Gloamthread Street" environment="12">
+      <coord x="-7" y="-13" z="0" />
+      <exit direction="east" target="59502"/>
+      <exit direction="west" target="59501"/>
+   </room>
+   <room id="59562" area="184" title="South Nightglass Avenue" environment="12">
+      <coord x="6" y="-17" z="0" />
+      <exit direction="south" target="59569"/>
+      <exit direction="north" target="59551"/>
+   </room>
+   <room id="59422" area="184" title="North Veil Avenue" environment="12">
+      <coord x="12" y="-6" z="0" />
+      <exit direction="south" target="59443"/>
+      <exit direction="north" target="59418"/>
+   </room>
+   <room id="59472" area="184" title="Inside a building" environment="9">
+      <coord x="10" y="-8" z="0" />
+      <exit direction="north" target="59442"/>
+   </room>
+   <room id="59473" area="184" title="North Veil Avenue" environment="12">
+      <coord x="12" y="-9" z="0" />
+      <exit direction="south" target="59478"/>
+      <exit direction="north" target="59460"/>
+   </room>
+   <room id="59500" area="184" title="Inside a building" environment="9">
+      <coord x="-8" y="-12" z="0" />
+      <exit direction="south" target="59501"/>
+   </room>
+   <room id="59560" area="184" title="Inside a building" environment="9">
+      <coord x="1" y="-16" z="0" />
+      <exit direction="west" target="59550"/>
+   </room>
+   <room id="59419" area="184" title="North Warp Avenue" environment="12">
+      <coord x="-12" y="-6" z="0" />
+      <exit direction="south" target="59423"/>
+      <exit direction="north" target="59409"/>
+   </room>
+   <room id="59551" area="184" title="South Nightglass Avenue" environment="12">
+      <coord x="6" y="-16" z="0" />
+      <exit direction="south" target="59562"/>
+      <exit direction="north" target="59544"/>
+   </room>
+   <room id="59548" area="184" title="South Warp Avenue" environment="12">
+      <coord x="-12" y="-16" z="0" />
+      <exit direction="south" target="59553"/>
+      <exit direction="north" target="59535"/>
+   </room>
+   <room id="59516" area="184" title="East Gloamthread Street" environment="12">
+      <coord x="10" y="-13" z="0" />
+      <exit direction="east" target="59533"/>
+      <exit direction="west" target="59532"/>
+   </room>
+   <room id="59410" area="184" title="Quorvel's Adamantine" environment="9">
+      <coord x="-11" y="-4" z="0" />
+      <exit direction="west" target="59405"/>
+   </room>
+   <room id="59448" area="184" title="West Widow Street" environment="12">
+      <coord x="-5" y="-7" z="0" />
+      <exit direction="east" target="59430"/>
+      <exit direction="west" target="59428"/>
+   </room>
+   <room id="59463" area="184" title="Inside a building" environment="9">
+      <coord x="-8" y="-8" z="0" />
+      <exit direction="north" target="59427"/>
+   </room>
+   <room id="59484" area="184" title="The Flanged Rod" environment="9">
+      <coord x="-1" y="-10" z="0" />
+      <exit direction="east" target="59476"/>
+   </room>
+   <room id="59488" area="184" title="South Nightglass Avenue" environment="12">
+      <coord x="6" y="-11" z="0" />
+      <exit direction="south" target="59495"/>
+      <exit direction="north" target="59477"/>
+   </room>
+   <room id="59434" area="184" title="Crown of Night" environment="9">
+      <coord x="2" y="-6" z="0" />
+      <exit direction="south" target="59435"/>
+   </room>
+   <room id="59585" area="184" title="East Shuttle Street" environment="12">
+      <coord x="4" y="-19" z="0" />
+      <exit direction="east" target="59600"/>
+      <exit direction="west" target="59599"/>
+   </room>
+   <room id="59527" area="184" title="South Matron Avenue" environment="12">
+      <coord x="0" y="-14" z="0" />
+      <exit direction="south" target="59541"/>
+      <exit direction="north" target="59507"/>
+   </room>
+   <room id="59458" area="184" title="East Widow Street" environment="12">
+      <coord x="9" y="-7" z="0" />
+      <exit direction="east" target="59442"/>
+      <exit direction="west" target="59440"/>
+   </room>
+   <room id="59515" area="184" title="The Long Reach" environment="9">
+      <coord x="10" y="-12" z="0" />
+      <exit direction="south" target="59516"/>
+   </room>
+   <room id="59429" area="184" title="Inside a building" environment="9">
+      <coord x="-4" y="-6" z="0" />
+      <exit direction="south" target="59430"/>
+   </room>
+   <room id="59485" area="184" title="South Matron Avenue" environment="12">
+      <coord x="0" y="-11" z="0" />
+      <exit direction="south" target="59494"/>
+      <exit direction="north" target="59476"/>
+   </room>
+   <room id="59490" area="184" title="Inside a building" environment="9">
+      <coord x="11" y="-10" z="0" />
+      <exit direction="east" target="59478"/>
+   </room>
+   <room id="59592" area="184" title="West Shuttle Street" environment="12">
+      <coord x="-11" y="-19" z="0" />
+      <exit direction="east" target="59573"/>
+      <exit direction="west" target="59571"/>
+   </room>
+   <room id="59558" area="184" title="Tzirik's Twin Blades" environment="9">
+      <coord x="-1" y="-16" z="0" />
+      <exit direction="east" target="59550"/>
+   </room>
+   <room id="59416" area="184" title="Inside a building" environment="9">
+      <coord x="7" y="-4" z="0" />
+      <exit direction="west" target="59407"/>
+   </room>
+   <room id="59483" area="184" title="The Widow's Edge" environment="9">
+      <coord x="-5" y="-10" z="0" />
+      <exit direction="west" target="59475"/>
+   </room>
+   <room id="59589" area="184" title="Inside a building" environment="9">
+      <coord x="10" y="-18" z="0" />
+      <exit direction="south" target="59590"/>
+   </room>
+   <room id="59505" area="184" title="Inside a building" environment="9">
+      <coord x="-2" y="-12" z="0" />
+      <exit direction="south" target="59506"/>
+   </room>
+   <room id="59455" area="184" title="East Widow Street" environment="12">
+      <coord x="5" y="-7" z="0" />
+      <exit direction="east" target="59438"/>
+      <exit direction="west" target="59437"/>
+   </room>
+   <room id="59557" area="184" title="Inside a building" environment="9">
+      <coord x="-5" y="-16" z="0" />
+      <exit direction="west" target="59549"/>
+   </room>
+   <room id="59378" area="184" title="North Warp Avenue" environment="12">
+      <coord x="-12" y="-2" z="0" />
+      <exit direction="south" target="59396"/>
+      <exit direction="north" target="59377"/>
+   </room>
+   <room id="59435" area="184" title="East Widow Street" environment="12">
+      <coord x="2" y="-7" z="0" />
+      <exit direction="east" target="59454"/>
+      <exit direction="west" target="59452"/>
+   </room>
+   <room id="59502" area="184" title="Crossing of Gloamthread Street and Spinneret Avenue" environment="12">
+      <coord x="-6" y="-13" z="0" />
+      <exit direction="east" target="59522"/>
+      <exit direction="west" target="59521"/>
+      <exit direction="north" target="59493"/>
+      <exit direction="south" target="59523"/>
+   </room>
+   <room id="59598" area="184" title="East Shuttle Street" environment="12">
+      <coord x="1" y="-19" z="0" />
+      <exit direction="east" target="59583"/>
+      <exit direction="west" target="59581"/>
+   </room>
+   <room id="59533" area="184" title="East Gloamthread Street" environment="12">
+      <coord x="11" y="-13" z="0" />
+      <exit direction="east" target="59517"/>
+      <exit direction="west" target="59516"/>
+   </room>
+   <room id="59383" area="184" title="West Silkfall Street" environment="12">
+      <coord x="-7" y="-1" z="0" />
+      <exit direction="east" target="59384"/>
+      <exit direction="west" target="59382"/>
+   </room>
+   <room id="59407" area="184" title="North Nightglass Avenue" environment="12">
+      <coord x="6" y="-4" z="0" />
+      <exit direction="south" target="59415"/>
+      <exit direction="north" target="59401"/>
+   </room>
+   <room id="59478" area="184" title="South Veil Avenue" environment="12">
+      <coord x="12" y="-10" z="0" />
+      <exit direction="south" target="59491"/>
+      <exit direction="north" target="59473"/>
+   </room>
+   <room id="59602" area="184" title="East Shuttle Street" environment="12">
+      <coord x="9" y="-19" z="0" />
+      <exit direction="east" target="59590"/>
+      <exit direction="west" target="59588"/>
+   </room>
+   <room id="59554" area="184" title="Inside a building" environment="9">
+      <coord x="-11" y="-16" z="0" />
+      <exit direction="west" target="59548"/>
+   </room>
+   <room id="59543" area="184" title="Silent Tread" environment="9">
+      <coord x="4" y="-14" z="0" />
+      <exit direction="north" target="59511"/>
+   </room>
+   <room id="59566" area="184" title="South Warp Avenue" environment="12">
+      <coord x="-12" y="-18" z="0" />
+      <exit direction="south" target="59571"/>
+      <exit direction="north" target="59553"/>
+   </room>
+   <room id="59544" area="184" title="South Nightglass Avenue" environment="12">
+      <coord x="6" y="-15" z="0" />
+      <exit direction="south" target="59551"/>
+      <exit direction="north" target="59531"/>
+   </room>
+   <room id="59552" area="184" title="South Veil Avenue" environment="12">
+      <coord x="12" y="-16" z="0" />
+      <exit direction="south" target="59565"/>
+      <exit direction="north" target="59547"/>
+   </room>
+   <room id="59441" area="184" title="Inside a building" environment="9">
+      <coord x="10" y="-6" z="0" />
+      <exit direction="south" target="59442"/>
+   </room>
+   <room id="59597" area="184" title="West Shuttle Street" environment="12">
+      <coord x="-1" y="-19" z="0" />
+      <exit direction="east" target="59581"/>
+      <exit direction="west" target="59580"/>
+   </room>
+   <room id="59433" area="184" title="Crossing of Widow Street and Matron Avenue" environment="12">
+      <coord x="0" y="-7" z="0" />
+      <exit direction="east" target="59452"/>
+      <exit direction="west" target="59451"/>
+      <exit direction="north" target="59300"/>
+      <exit direction="south" target="59453"/>
+   </room>
+   <room id="59431" area="184" title="Inside a building" environment="9">
+      <coord x="-2" y="-6" z="0" />
+      <exit direction="south" target="59432"/>
+   </room>
+   <room id="59412" area="184" title="North Spinneret Avenue" environment="12">
+      <coord x="-6" y="-5" z="0" />
+      <exit direction="south" target="59420"/>
+      <exit direction="north" target="59406"/>
+   </room>
+   <room id="59430" area="184" title="West Widow Street" environment="12">
+      <coord x="-4" y="-7" z="0" />
+      <exit direction="east" target="59450"/>
+      <exit direction="west" target="59448"/>
+   </room>
+   <room id="59511" area="184" title="East Gloamthread Street" environment="12">
+      <coord x="4" y="-13" z="0" />
+      <exit direction="east" target="59529"/>
+      <exit direction="west" target="59528"/>
+   </room>
+   <room id="59444" area="184" title="West Widow Street" environment="12">
+      <coord x="-11" y="-7" z="0" />
+      <exit direction="east" target="59425"/>
+      <exit direction="west" target="59423"/>
+   </room>
+   <room id="59396" area="184" title="North Warp Avenue" environment="12">
+      <coord x="-12" y="-3" z="0" />
+      <exit direction="south" target="59405"/>
+      <exit direction="north" target="59378"/>
+   </room>
+   <room id="59535" area="184" title="South Warp Avenue" environment="12">
+      <coord x="-12" y="-15" z="0" />
+      <exit direction="south" target="59548"/>
+      <exit direction="north" target="59519"/>
+   </room>
+   <room id="59525" area="184" title="West Gloamthread Street" environment="12">
+      <coord x="-1" y="-13" z="0" />
+      <exit direction="east" target="59507"/>
+      <exit direction="west" target="59506"/>
+   </room>
+   <room id="59508" area="184" title="Inside a building" environment="9">
+      <coord x="2" y="-12" z="0" />
+      <exit direction="south" target="59509"/>
+   </room>
+   <room id="59480" area="184" title="The Closed Hand" environment="9">
+      <coord x="-11" y="-10" z="0" />
+      <exit direction="west" target="59474"/>
+   </room>
+   <room id="59487" area="184" title="Inside a building" environment="9">
+      <coord x="5" y="-10" z="0" />
+      <exit direction="east" target="59477"/>
+   </room>
+   <room id="59504" area="184" title="West Gloamthread Street" environment="12">
+      <coord x="-4" y="-13" z="0" />
+      <exit direction="east" target="59524"/>
+      <exit direction="west" target="59522"/>
+   </room>
+   <room id="59445" area="184" title="North Warp Avenue" environment="12">
+      <coord x="-12" y="-8" z="0" />
+      <exit direction="south" target="59461"/>
+      <exit direction="north" target="59423"/>
+   </room>
+   <room id="59494" area="184" title="South Matron Avenue" environment="12">
+      <coord x="0" y="-12" z="0" />
+      <exit direction="south" target="59507"/>
+      <exit direction="north" target="59485"/>
+   </room>
+   <room id="59546" area="184" title="Inside a building" environment="9">
+      <coord x="10" y="-14" z="0" />
+      <exit direction="north" target="59516"/>
+   </room>
+   <room id="59555" area="184" title="Inside a building" environment="9">
+      <coord x="-7" y="-16" z="0" />
+      <exit direction="east" target="59549"/>
+   </room>
+   <room id="59506" area="184" title="West Gloamthread Street" environment="12">
+      <coord x="-2" y="-13" z="0" />
+      <exit direction="east" target="59525"/>
+      <exit direction="west" target="59524"/>
+   </room>
+   <room id="59387" area="184" title="Crossing of Silkfall Street and Nightglass Avenue" environment="12">
+      <coord x="6" y="-1" z="0" />
+      <exit direction="east" target="59388"/>
+      <exit direction="west" target="59386"/>
+      <exit direction="south" target="59389"/>
+   </room>
+   <room id="59509" area="184" title="East Gloamthread Street" environment="12">
+      <coord x="2" y="-13" z="0" />
+      <exit direction="east" target="59528"/>
+      <exit direction="west" target="59526"/>
+   </room>
+   <room id="59397" area="184" title="Inside a building" environment="9">
+      <coord x="-10" y="-2" z="0" />
+      <exit direction="north" target="59380"/>
+   </room>
+   <room id="59540" area="184" title="Inside a building" environment="9">
+      <coord x="-2" y="-14" z="0" />
+      <exit direction="north" target="59506"/>
+   </room>
+   <room id="59420" area="184" title="North Spinneret Avenue" environment="12">
+      <coord x="-6" y="-6" z="0" />
+      <exit direction="south" target="59428"/>
+      <exit direction="north" target="59412"/>
+   </room>
+   <room id="59465" area="184" title="Inside a building" environment="9">
+      <coord x="-4" y="-8" z="0" />
+      <exit direction="north" target="59430"/>
+   </room>
+   <room id="59556" area="184" title="South Spinneret Avenue" environment="12">
+      <coord x="-6" y="-17" z="0" />
+      <exit direction="south" target="59567"/>
+      <exit direction="north" target="59549"/>
+   </room>
+   <room id="59564" area="184" title="Inside a building" environment="9">
+      <coord x="11" y="-16" z="0" />
+      <exit direction="east" target="59552"/>
+   </room>
+   <room id="59406" area="184" title="North Spinneret Avenue" environment="12">
+      <coord x="-6" y="-4" z="0" />
+      <exit direction="south" target="59412"/>
+      <exit direction="north" target="59399"/>
+   </room>
+   <room id="59394" area="184" title="Crossing of Silkfall Street and Veil Avenue" environment="12">
+      <coord x="12" y="-1" z="0" />
+      <exit direction="west" target="59393"/>
+      <exit direction="south" target="59395"/>
+   </room>
+   <room id="59451" area="184" title="West Widow Street" environment="12">
+      <coord x="-1" y="-7" z="0" />
+      <exit direction="east" target="59433"/>
+      <exit direction="west" target="59432"/>
+   </room>
+   <room id="59404" area="184" title="North Veil Avenue" environment="12">
+      <coord x="12" y="-3" z="0" />
+      <exit direction="south" target="59408"/>
+      <exit direction="north" target="59395"/>
+   </room>
+   <room id="59467" area="184" title="North Matron Avenue" environment="12">
+      <coord x="0" y="-9" z="0" />
+      <exit direction="south" target="59476"/>
+      <exit direction="north" target="59453"/>
+   </room>
+   <room id="59563" area="184" title="Quorvel's Adamantine" environment="9">
+      <coord x="7" y="-16" z="0" />
+      <exit direction="west" target="59551"/>
+   </room>
+   <room id="59530" area="184" title="East Gloamthread Street" environment="12">
+      <coord x="7" y="-13" z="0" />
+      <exit direction="east" target="59514"/>
+      <exit direction="west" target="59512"/>
+   </room>
+   <room id="59398" area="184" title="Draevin's Dark Gems" environment="9">
+      <coord x="-8" y="-2" z="0" />
+      <exit direction="north" target="59382"/>
+   </room>
+   <room id="59571" area="184" title="Crossing of Shuttle Street and Warp Avenue" environment="12">
+      <coord x="-12" y="-19" z="0" />
+      <exit direction="east" target="59592"/>
+      <exit direction="north" target="59566"/>
+   </room>
+   <room id="59574" area="184" title="Inside a building" environment="9">
+      <coord x="-8" y="-18" z="0" />
+      <exit direction="south" target="59575"/>
+   </room>
+   <room id="59425" area="184" title="West Widow Street" environment="12">
+      <coord x="-10" y="-7" z="0" />
+      <exit direction="east" target="59446"/>
+      <exit direction="west" target="59444"/>
+   </room>
+   <room id="59390" area="184" title="East Silkfall Street" environment="12">
+      <coord x="8" y="-1" z="0" />
+      <exit direction="east" target="59391"/>
+      <exit direction="west" target="59388"/>
+   </room>
+   <room id="59514" area="184" title="East Gloamthread Street" environment="12">
+      <coord x="8" y="-13" z="0" />
+      <exit direction="east" target="59532"/>
+      <exit direction="west" target="59530"/>
+   </room>
+   <room id="59400" area="184" title="Inside a building" environment="9">
+      <coord x="4" y="-2" z="0" />
+      <exit direction="north" target="59295"/>
+   </room>
+   <room id="59580" area="184" title="West Shuttle Street" environment="12">
+      <coord x="-2" y="-19" z="0" />
+      <exit direction="east" target="59597"/>
+      <exit direction="west" target="59596"/>
+   </room>
+   <room id="59575" area="184" title="West Shuttle Street" environment="12">
+      <coord x="-8" y="-19" z="0" />
+      <exit direction="east" target="59594"/>
+      <exit direction="west" target="59593"/>
+   </room>
+   <room id="59537" area="184" title="The Spider's Ward" environment="9">
+      <coord x="-8" y="-14" z="0" />
+      <exit direction="north" target="59501"/>
+   </room>
+   <room id="59413" area="184" title="Inside a building" environment="9">
+      <coord x="-5" y="-4" z="0" />
+      <exit direction="west" target="59406"/>
+   </room>
+   <room id="59600" area="184" title="East Shuttle Street" environment="12">
+      <coord x="5" y="-19" z="0" />
+      <exit direction="east" target="59586"/>
+      <exit direction="west" target="59585"/>
+   </room>
+   <room id="59578" area="184" title="West Shuttle Street" environment="12">
+      <coord x="-4" y="-19" z="0" />
+      <exit direction="east" target="59596"/>
+      <exit direction="west" target="59595"/>
+   </room>
+   <room id="59428" area="184" title="Crossing of Widow Street and Spinneret Avenue" environment="12">
+      <coord x="-6" y="-7" z="0" />
+      <exit direction="east" target="59448"/>
+      <exit direction="west" target="59447"/>
+      <exit direction="north" target="59420"/>
+      <exit direction="south" target="59449"/>
+   </room>
+   <room id="59493" area="184" title="South Spinneret Avenue" environment="12">
+      <coord x="-6" y="-12" z="0" />
+      <exit direction="south" target="59502"/>
+      <exit direction="north" target="59482"/>
+   </room>
+   <room id="59437" area="184" title="East Widow Street" environment="12">
+      <coord x="4" y="-7" z="0" />
+      <exit direction="east" target="59455"/>
+      <exit direction="west" target="59454"/>
+   </room>
+   <room id="59450" area="184" title="West Widow Street" environment="12">
+      <coord x="-3" y="-7" z="0" />
+      <exit direction="east" target="59432"/>
+      <exit direction="west" target="59430"/>
+   </room>
+   <room id="59466" area="184" title="Crown of Night" environment="9">
+      <coord x="-2" y="-8" z="0" />
+      <exit direction="north" target="59432"/>
+   </room>
+   <room id="59526" area="184" title="East Gloamthread Street" environment="12">
+      <coord x="1" y="-13" z="0" />
+      <exit direction="east" target="59509"/>
+      <exit direction="west" target="59507"/>
+   </room>
+   <room id="59520" area="184" title="West Gloamthread Street" environment="12">
+      <coord x="-9" y="-13" z="0" />
+      <exit direction="east" target="59501"/>
+      <exit direction="west" target="59499"/>
+   </room>
+   <room id="59395" area="184" title="North Veil Avenue" environment="12">
+      <coord x="12" y="-2" z="0" />
+      <exit direction="south" target="59404"/>
+      <exit direction="north" target="59394"/>
+   </room>
+   <room id="59482" area="184" title="South Spinneret Avenue" environment="12">
+      <coord x="-6" y="-11" z="0" />
+      <exit direction="south" target="59493"/>
+      <exit direction="north" target="59475"/>
+   </room>
+   <room id="59549" area="184" title="South Spinneret Avenue" environment="12">
+      <coord x="-6" y="-16" z="0" />
+      <exit direction="south" target="59556"/>
+      <exit direction="north" target="59538"/>
+   </room>
+   <room id="59442" area="184" title="East Widow Street" environment="12">
+      <coord x="10" y="-7" z="0" />
+      <exit direction="east" target="59459"/>
+      <exit direction="west" target="59458"/>
    </room>
    <room id="56286" area="163" title="Inside a building" environment="9">
       <coord x="-11" y="1" z="0" />
@@ -201525,16 +202861,651 @@
       <coord x="-1" y="10" z="0" />
       <exit direction="south" target="7803"/>
    </room>
+   <room id="59047" area="185" title="North Silence Avenue" environment="12">
+      <coord x="-1" y="1" z="0" />
+      <exit direction="south" target="59046"/>
+      <exit direction="north" target="59659"/>
+   </room>
+   <room id="59048" area="185" title="South Silence Avenue" environment="12">
+      <coord x="-1" y="-1" z="0" />
+      <exit direction="south" target="59676"/>
+      <exit direction="north" target="59046"/>
+   </room>
    <room id="59046" area="185" title="South Silence Avenue" environment="12">
       <coord x="-1" y="0" z="0" />
+      <exit direction="west" target="59673" door="1"/>
       <exit direction="east" target="59018"/>
-      <exit direction="north" target="59047"/>
       <exit direction="south" target="59048"/>
+      <exit direction="north" target="59047"/>
    </room>
    <room id="59018" area="185" title="East Gate of Thoughtmire" environment="12">
       <coord x="0" y="0" z="0" />
-      <exit direction="east" target="59019"/>
       <exit direction="west" target="59046"/>
+      <exit direction="east" target="59019"/>
+   </room>
+   <room id="59684" area="185" title="East Hollow Street" environment="12">
+      <coord x="-5" y="-3" z="0" />
+      <exit direction="east" target="59694"/>
+      <exit direction="west" target="59692"/>
+   </room>
+   <room id="59701" area="185" title="Inside a building" environment="9">
+      <coord x="-5" y="-4" z="0" />
+      <exit direction="north" target="59684"/>
+   </room>
+   <room id="59722" area="185" title="Crossing of Brinepool Street and Farthought Avenue" environment="12">
+      <coord x="-7" y="-9" z="0" />
+      <exit direction="west" target="59730"/>
+      <exit direction="east" target="59731"/>
+      <exit direction="north" target="59715"/>
+   </room>
+   <room id="59662" area="185" title="Inside a building" environment="9">
+      <coord x="-9" y="2" z="0" />
+      <exit direction="north" target="59644"/>
+   </room>
+   <room id="59655" area="185" title="East Murmur Street" environment="12">
+      <coord x="-6" y="3" z="0" />
+      <exit direction="east" target="59647"/>
+      <exit direction="west" target="59645"/>
+   </room>
+   <room id="59645" area="185" title="Crossing of Murmur Street and Farthought Avenue" environment="12">
+      <coord x="-7" y="3" z="0" />
+      <exit direction="east" target="59655"/>
+      <exit direction="west" target="59654"/>
+      <exit direction="north" target="59638"/>
+      <exit direction="south" target="59656"/>
+   </room>
+   <room id="59689" area="185" title="South Quietus Avenue" environment="12">
+      <coord x="-13" y="-4" z="0" />
+      <exit direction="south" target="59697"/>
+      <exit direction="north" target="59677"/>
+   </room>
+   <room id="59692" area="185" title="East Hollow Street" environment="12">
+      <coord x="-6" y="-3" z="0" />
+      <exit direction="east" target="59684"/>
+      <exit direction="west" target="59682"/>
+   </room>
+   <room id="59608" area="185" title="West Stillwater Street" environment="12">
+      <coord x="-10" y="9" z="0" />
+      <exit direction="east" target="59609"/>
+      <exit direction="west" target="59607"/>
+   </room>
+   <room id="59731" area="185" title="East Brinepool Street" environment="12">
+      <coord x="-6" y="-9" z="0" />
+      <exit direction="east" target="59724"/>
+      <exit direction="west" target="59722"/>
+   </room>
+   <room id="59687" area="185" title="Crossing of Hollow Street and Silence Avenue" environment="12">
+      <coord x="-1" y="-3" z="0" />
+      <exit direction="west" target="59695"/>
+      <exit direction="south" target="59696"/>
+      <exit direction="north" target="59676"/>
+   </room>
+   <room id="59713" area="185" title="South Silence Avenue" environment="12">
+      <coord x="-1" y="-7" z="0" />
+      <exit direction="south" target="59716"/>
+      <exit direction="north" target="59706"/>
+   </room>
+   <room id="59681" area="185" title="West Hollow Street" environment="12">
+      <coord x="-9" y="-3" z="0" />
+      <exit direction="east" target="59691"/>
+      <exit direction="west" target="59690"/>
+   </room>
+   <room id="59714" area="185" title="South Quietus Avenue" environment="12">
+      <coord x="-13" y="-8" z="0" />
+      <exit direction="south" target="59717"/>
+      <exit direction="north" target="59707"/>
+   </room>
+   <room id="59615" area="185" title="East Stillwater Street" environment="12">
+      <coord x="-4" y="9" z="0" />
+      <exit direction="east" target="59616"/>
+      <exit direction="west" target="59614"/>
+   </room>
+   <room id="59706" area="185" title="South Silence Avenue" environment="12">
+      <coord x="-1" y="-6" z="0" />
+      <exit direction="south" target="59713"/>
+      <exit direction="north" target="59703"/>
+   </room>
+   <room id="59660" area="185" title="North Quietus Avenue" environment="12">
+      <coord x="-13" y="1" z="0" />
+      <exit direction="south" target="59666"/>
+      <exit direction="north" target="59652"/>
+   </room>
+   <room id="59632" area="185" title="Inside a building" environment="9">
+      <coord x="-8" y="6" z="0" />
+      <exit direction="east" target="59628"/>
+   </room>
+   <room id="59641" area="185" title="The Guided Hand" environment="9">
+      <coord x="-11" y="4" z="0" />
+      <exit direction="south" target="59642"/>
+   </room>
+   <room id="59620" area="185" title="North Quietus Avenue" environment="12">
+      <coord x="-13" y="7" z="0" />
+      <exit direction="south" target="59627"/>
+      <exit direction="north" target="59605"/>
+   </room>
+   <room id="59675" area="185" title="South Farthought Avenue" environment="12">
+      <coord x="-7" y="-2" z="0" />
+      <exit direction="south" target="59682"/>
+      <exit direction="north" target="59671"/>
+   </room>
+   <room id="59697" area="185" title="South Quietus Avenue" environment="12">
+      <coord x="-13" y="-5" z="0" />
+      <exit direction="south" target="59704"/>
+      <exit direction="north" target="59689"/>
+   </room>
+   <room id="59606" area="185" title="West Stillwater Street" environment="12">
+      <coord x="-12" y="9" z="0" />
+      <exit direction="east" target="59607"/>
+      <exit direction="west" target="59604"/>
+   </room>
+   <room id="59676" area="185" title="South Silence Avenue" environment="12">
+      <coord x="-1" y="-2" z="0" />
+      <exit direction="south" target="59687"/>
+      <exit direction="north" target="59048"/>
+   </room>
+   <room id="59636" area="185" title="North Silence Avenue" environment="12">
+      <coord x="-1" y="5" z="0" />
+      <exit direction="south" target="59639"/>
+      <exit direction="north" target="59629"/>
+   </room>
+   <room id="59705" area="185" title="South Farthought Avenue" environment="12">
+      <coord x="-7" y="-6" z="0" />
+      <exit direction="south" target="59710"/>
+      <exit direction="north" target="59700"/>
+   </room>
+   <room id="59732" area="185" title="East Brinepool Street" environment="12">
+      <coord x="-4" y="-9" z="0" />
+      <exit direction="east" target="59726"/>
+      <exit direction="west" target="59724"/>
+   </room>
+   <room id="59730" area="185" title="West Brinepool Street" environment="12">
+      <coord x="-8" y="-9" z="0" />
+      <exit direction="east" target="59722"/>
+      <exit direction="west" target="59721"/>
+   </room>
+   <room id="59695" area="185" title="East Hollow Street" environment="12">
+      <coord x="-2" y="-3" z="0" />
+      <exit direction="east" target="59687"/>
+      <exit direction="west" target="59686"/>
+   </room>
+   <room id="59707" area="185" title="South Quietus Avenue" environment="12">
+      <coord x="-13" y="-7" z="0" />
+      <exit direction="south" target="59714"/>
+      <exit direction="north" target="59704"/>
+   </room>
+   <room id="59616" area="185" title="East Stillwater Street" environment="12">
+      <coord x="-3" y="9" z="0" />
+      <exit direction="east" target="59617"/>
+      <exit direction="west" target="59615"/>
+   </room>
+   <room id="59639" area="185" title="North Silence Avenue" environment="12">
+      <coord x="-1" y="4" z="0" />
+      <exit direction="south" target="59650"/>
+      <exit direction="north" target="59636"/>
+   </room>
+   <room id="59727" area="185" title="Crossing of Brinepool Street and Silence Avenue" environment="12">
+      <coord x="-1" y="-9" z="0" />
+      <exit direction="west" target="59733"/>
+      <exit direction="north" target="59716"/>
+   </room>
+   <room id="59728" area="185" title="West Brinepool Street" environment="12">
+      <coord x="-12" y="-9" z="0" />
+      <exit direction="east" target="59719"/>
+      <exit direction="west" target="59717"/>
+   </room>
+   <room id="59622" area="185" title="The Parting Edge" environment="9">
+      <coord x="-9" y="8" z="0" />
+      <exit direction="north" target="59609"/>
+   </room>
+   <room id="59673" area="185" title="Remembered Stones" environment="9">
+      <coord x="-2" y="0" z="0" />
+      <exit direction="east" target="59046" door="1"/>
+   </room>
+   <room id="59699" area="185" title="The Quiet Skull" environment="9">
+      <coord x="-9" y="-4" z="0" />
+      <exit direction="north" target="59681"/>
+   </room>
+   <room id="59718" area="185" title="Inside a building" environment="9">
+      <coord x="-11" y="-8" z="0" />
+      <exit direction="south" target="59719"/>
+   </room>
+   <room id="59700" area="185" title="South Farthought Avenue" environment="12">
+      <coord x="-7" y="-5" z="0" />
+      <exit direction="south" target="59705"/>
+      <exit direction="north" target="59693"/>
+   </room>
+   <room id="59642" area="185" title="West Murmur Street" environment="12">
+      <coord x="-11" y="3" z="0" />
+      <exit direction="east" target="59653"/>
+      <exit direction="west" target="59651"/>
+   </room>
+   <room id="59674" area="185" title="South Quietus Avenue" environment="12">
+      <coord x="-13" y="-2" z="0" />
+      <exit direction="south" target="59677"/>
+      <exit direction="north" target="59668"/>
+   </room>
+   <room id="59720" area="185" title="The Calm Surface" environment="9">
+      <coord x="-9" y="-8" z="0" />
+      <exit direction="south" target="59721"/>
+   </room>
+   <room id="59614" area="185" title="East Stillwater Street" environment="12">
+      <coord x="-5" y="9" z="0" />
+      <exit direction="east" target="59615"/>
+      <exit direction="west" target="59612"/>
+   </room>
+   <room id="59635" area="185" title="Inside a building" environment="9">
+      <coord x="-2" y="6" z="0" />
+      <exit direction="east" target="59629"/>
+   </room>
+   <room id="59669" area="185" title="Inside a building" environment="9">
+      <coord x="-12" y="0" z="0" />
+      <exit direction="west" target="59666"/>
+   </room>
+   <room id="59661" area="185" title="The Cleaving Thought" environment="9">
+      <coord x="-11" y="2" z="0" />
+      <exit direction="north" target="59642"/>
+   </room>
+   <room id="59680" area="185" title="The Patient String" environment="9">
+      <coord x="-9" y="-2" z="0" />
+      <exit direction="south" target="59681"/>
+   </room>
+   <room id="59643" area="185" title="Inside a building" environment="9">
+      <coord x="-9" y="4" z="0" />
+      <exit direction="south" target="59644"/>
+   </room>
+   <room id="59704" area="185" title="South Quietus Avenue" environment="12">
+      <coord x="-13" y="-6" z="0" />
+      <exit direction="south" target="59707"/>
+      <exit direction="north" target="59697"/>
+   </room>
+   <room id="59723" area="185" title="Inside a building" environment="9">
+      <coord x="-5" y="-8" z="0" />
+      <exit direction="south" target="59724"/>
+   </room>
+   <room id="59657" area="185" title="East Murmur Street" environment="12">
+      <coord x="-4" y="3" z="0" />
+      <exit direction="east" target="59649"/>
+      <exit direction="west" target="59647"/>
+   </room>
+   <room id="59656" area="185" title="North Farthought Avenue" environment="12">
+      <coord x="-7" y="2" z="0" />
+      <exit direction="south" target="59663"/>
+      <exit direction="north" target="59645"/>
+   </room>
+   <room id="59715" area="185" title="South Farthought Avenue" environment="12">
+      <coord x="-7" y="-8" z="0" />
+      <exit direction="south" target="59722"/>
+      <exit direction="north" target="59710"/>
+   </room>
+   <room id="59623" area="185" title="North Farthought Avenue" environment="12">
+      <coord x="-7" y="7" z="0" />
+      <exit direction="south" target="59628"/>
+      <exit direction="north" target="59613"/>
+   </room>
+   <room id="59708" area="185" title="The Cleaving Thought" environment="9">
+      <coord x="-12" y="-6" z="0" />
+      <exit direction="west" target="59704"/>
+   </room>
+   <room id="59651" area="185" title="West Murmur Street" environment="12">
+      <coord x="-12" y="3" z="0" />
+      <exit direction="east" target="59642"/>
+      <exit direction="west" target="59640"/>
+   </room>
+   <room id="59671" area="185" title="South Farthought Avenue" environment="12">
+      <coord x="-7" y="-1" z="0" />
+      <exit direction="south" target="59675"/>
+      <exit direction="north" target="59667"/>
+   </room>
+   <room id="59691" area="185" title="West Hollow Street" environment="12">
+      <coord x="-8" y="-3" z="0" />
+      <exit direction="east" target="59682"/>
+      <exit direction="west" target="59681"/>
+   </room>
+   <room id="59724" area="185" title="East Brinepool Street" environment="12">
+      <coord x="-5" y="-9" z="0" />
+      <exit direction="east" target="59732"/>
+      <exit direction="west" target="59731"/>
+   </room>
+   <room id="59665" area="185" title="The Veil Below" environment="9">
+      <coord x="-3" y="2" z="0" />
+      <exit direction="north" target="59649"/>
+   </room>
+   <room id="59653" area="185" title="West Murmur Street" environment="12">
+      <coord x="-10" y="3" z="0" />
+      <exit direction="east" target="59644"/>
+      <exit direction="west" target="59642"/>
+   </room>
+   <room id="59698" area="185" title="The Parting Edge" environment="9">
+      <coord x="-11" y="-4" z="0" />
+      <exit direction="north" target="59679"/>
+   </room>
+   <room id="59630" area="185" title="North Quietus Avenue" environment="12">
+      <coord x="-13" y="5" z="0" />
+      <exit direction="south" target="59637"/>
+      <exit direction="north" target="59627"/>
+   </room>
+   <room id="59663" area="185" title="North Farthought Avenue" environment="12">
+      <coord x="-7" y="1" z="0" />
+      <exit direction="south" target="59667"/>
+      <exit direction="north" target="59656"/>
+   </room>
+   <room id="59678" area="185" title="Inside a building" environment="9">
+      <coord x="-11" y="-2" z="0" />
+      <exit direction="south" target="59679"/>
+   </room>
+   <room id="59716" area="185" title="South Silence Avenue" environment="12">
+      <coord x="-1" y="-8" z="0" />
+      <exit direction="south" target="59727"/>
+      <exit direction="north" target="59713"/>
+   </room>
+   <room id="59648" area="185" title="Soundless Steps" environment="9">
+      <coord x="-3" y="4" z="0" />
+      <exit direction="south" target="59649"/>
+   </room>
+   <room id="59609" area="185" title="West Stillwater Street" environment="12">
+      <coord x="-9" y="9" z="0" />
+      <exit direction="east" target="59610"/>
+      <exit direction="west" target="59608"/>
+   </room>
+   <room id="59668" area="185" title="South Quietus Avenue" environment="12">
+      <coord x="-13" y="-1" z="0" />
+      <exit direction="south" target="59674"/>
+      <exit direction="north" target="59666"/>
+   </room>
+   <room id="59638" area="185" title="North Farthought Avenue" environment="12">
+      <coord x="-7" y="4" z="0" />
+      <exit direction="south" target="59645"/>
+      <exit direction="north" target="59633"/>
+   </room>
+   <room id="59667" area="185" title="South Farthought Avenue" environment="12">
+      <coord x="-7" y="0" z="0" />
+      <exit direction="south" target="59671"/>
+      <exit direction="north" target="59663"/>
+   </room>
+   <room id="59627" area="185" title="North Quietus Avenue" environment="12">
+      <coord x="-13" y="6" z="0" />
+      <exit direction="south" target="59630"/>
+      <exit direction="north" target="59620"/>
+   </room>
+   <room id="59628" area="185" title="North Farthought Avenue" environment="12">
+      <coord x="-7" y="6" z="0" />
+      <exit direction="south" target="59633"/>
+      <exit direction="north" target="59623"/>
+   </room>
+   <room id="59664" area="185" title="The Long Thought" environment="9">
+      <coord x="-5" y="2" z="0" />
+      <exit direction="north" target="59647"/>
+   </room>
+   <room id="59621" area="185" title="Inside a building" environment="9">
+      <coord x="-11" y="8" z="0" />
+      <exit direction="north" target="59607"/>
+   </room>
+   <room id="59633" area="185" title="North Farthought Avenue" environment="12">
+      <coord x="-7" y="5" z="0" />
+      <exit direction="south" target="59638"/>
+      <exit direction="north" target="59628"/>
+   </room>
+   <room id="59686" area="185" title="East Hollow Street" environment="12">
+      <coord x="-3" y="-3" z="0" />
+      <exit direction="east" target="59695"/>
+      <exit direction="west" target="59694"/>
+   </room>
+   <room id="59677" area="185" title="Crossing of Hollow Street and Quietus Avenue" environment="12">
+      <coord x="-13" y="-3" z="0" />
+      <exit direction="east" target="59688"/>
+      <exit direction="south" target="59689"/>
+      <exit direction="north" target="59674"/>
+   </room>
+   <room id="59710" area="185" title="South Farthought Avenue" environment="12">
+      <coord x="-7" y="-7" z="0" />
+      <exit direction="south" target="59715"/>
+      <exit direction="north" target="59705"/>
+   </room>
+   <room id="59733" area="185" title="East Brinepool Street" environment="12">
+      <coord x="-2" y="-9" z="0" />
+      <exit direction="east" target="59727"/>
+      <exit direction="west" target="59726"/>
+   </room>
+   <room id="59729" area="185" title="West Brinepool Street" environment="12">
+      <coord x="-10" y="-9" z="0" />
+      <exit direction="east" target="59721"/>
+      <exit direction="west" target="59719"/>
+   </room>
+   <room id="59649" area="185" title="East Murmur Street" environment="12">
+      <coord x="-3" y="3" z="0" />
+      <exit direction="east" target="59658"/>
+      <exit direction="west" target="59657"/>
+   </room>
+   <room id="59709" area="185" title="Inside a building" environment="9">
+      <coord x="-8" y="-6" z="0" />
+      <exit direction="east" target="59705"/>
+   </room>
+   <room id="59624" area="185" title="Inside a building" environment="9">
+      <coord x="-5" y="8" z="0" />
+      <exit direction="north" target="59614"/>
+   </room>
+   <room id="59682" area="185" title="Crossing of Hollow Street and Farthought Avenue" environment="12">
+      <coord x="-7" y="-3" z="0" />
+      <exit direction="east" target="59692"/>
+      <exit direction="west" target="59691"/>
+      <exit direction="north" target="59675"/>
+      <exit direction="south" target="59693"/>
+   </room>
+   <room id="59659" area="185" title="North Silence Avenue" environment="12">
+      <coord x="-1" y="2" z="0" />
+      <exit direction="south" target="59047"/>
+      <exit direction="north" target="59650"/>
+   </room>
+   <room id="59670" area="185" title="Inside a building" environment="9">
+      <coord x="-8" y="0" z="0" />
+      <exit direction="east" target="59667"/>
+   </room>
+   <room id="59612" area="185" title="East Stillwater Street" environment="12">
+      <coord x="-6" y="9" z="0" />
+      <exit direction="east" target="59614"/>
+      <exit direction="west" target="59611"/>
+   </room>
+   <room id="59625" area="185" title="Inside a building" environment="9">
+      <coord x="-3" y="8" z="0" />
+      <exit direction="north" target="59616"/>
+   </room>
+   <room id="59672" area="185" title="The Blunt Argument" environment="9">
+      <coord x="-6" y="0" z="0" />
+      <exit direction="west" target="59667"/>
+   </room>
+   <room id="59694" area="185" title="East Hollow Street" environment="12">
+      <coord x="-4" y="-3" z="0" />
+      <exit direction="east" target="59686"/>
+      <exit direction="west" target="59684"/>
+   </room>
+   <room id="59717" area="185" title="Crossing of Brinepool Street and Quietus Avenue" environment="12">
+      <coord x="-13" y="-9" z="0" />
+      <exit direction="east" target="59728"/>
+      <exit direction="north" target="59714"/>
+   </room>
+   <room id="59647" area="185" title="East Murmur Street" environment="12">
+      <coord x="-5" y="3" z="0" />
+      <exit direction="east" target="59657"/>
+      <exit direction="west" target="59655"/>
+   </room>
+   <room id="59644" area="185" title="West Murmur Street" environment="12">
+      <coord x="-9" y="3" z="0" />
+      <exit direction="east" target="59654"/>
+      <exit direction="west" target="59653"/>
+   </room>
+   <room id="59702" area="185" title="Inside a building" environment="9">
+      <coord x="-3" y="-4" z="0" />
+      <exit direction="north" target="59686"/>
+   </room>
+   <room id="59711" area="185" title="Inside a building" environment="9">
+      <coord x="-6" y="-6" z="0" />
+      <exit direction="west" target="59705"/>
+   </room>
+   <room id="59604" area="185" title="Crossing of Stillwater Street and Quietus Avenue" environment="12">
+      <coord x="-13" y="9" z="0" />
+      <exit direction="east" target="59606"/>
+      <exit direction="south" target="59605"/>
+   </room>
+   <room id="59613" area="185" title="North Farthought Avenue" environment="12">
+      <coord x="-7" y="8" z="0" />
+      <exit direction="south" target="59623"/>
+      <exit direction="north" target="59611"/>
+   </room>
+   <room id="59605" area="185" title="North Quietus Avenue" environment="12">
+      <coord x="-13" y="8" z="0" />
+      <exit direction="south" target="59620"/>
+      <exit direction="north" target="59604"/>
+   </room>
+   <room id="59719" area="185" title="West Brinepool Street" environment="12">
+      <coord x="-11" y="-9" z="0" />
+      <exit direction="east" target="59729"/>
+      <exit direction="west" target="59728"/>
+   </room>
+   <room id="59685" area="185" title="Inside a building" environment="9">
+      <coord x="-3" y="-2" z="0" />
+      <exit direction="south" target="59686"/>
+   </room>
+   <room id="59640" area="185" title="Crossing of Murmur Street and Quietus Avenue" environment="12">
+      <coord x="-13" y="3" z="0" />
+      <exit direction="east" target="59651"/>
+      <exit direction="south" target="59652"/>
+      <exit direction="north" target="59637"/>
+   </room>
+   <room id="59631" area="185" title="Inside a building" environment="9">
+      <coord x="-12" y="6" z="0" />
+      <exit direction="west" target="59627"/>
+   </room>
+   <room id="59721" area="185" title="West Brinepool Street" environment="12">
+      <coord x="-9" y="-9" z="0" />
+      <exit direction="east" target="59730"/>
+      <exit direction="west" target="59729"/>
+   </room>
+   <room id="59637" area="185" title="North Quietus Avenue" environment="12">
+      <coord x="-13" y="4" z="0" />
+      <exit direction="south" target="59640"/>
+      <exit direction="north" target="59630"/>
+   </room>
+   <room id="59618" area="185" title="Crossing of Stillwater Street and Silence Avenue" environment="12">
+      <coord x="-1" y="9" z="0" />
+      <exit direction="west" target="59617"/>
+      <exit direction="south" target="59619"/>
+   </room>
+   <room id="59634" area="185" title="Inside a building" environment="9">
+      <coord x="-6" y="6" z="0" />
+      <exit direction="west" target="59628"/>
+   </room>
+   <room id="59654" area="185" title="West Murmur Street" environment="12">
+      <coord x="-8" y="3" z="0" />
+      <exit direction="east" target="59645"/>
+      <exit direction="west" target="59644"/>
+   </room>
+   <room id="59658" area="185" title="East Murmur Street" environment="12">
+      <coord x="-2" y="3" z="0" />
+      <exit direction="east" target="59650"/>
+      <exit direction="west" target="59649"/>
+   </room>
+   <room id="59607" area="185" title="West Stillwater Street" environment="12">
+      <coord x="-11" y="9" z="0" />
+      <exit direction="east" target="59608"/>
+      <exit direction="west" target="59606"/>
+   </room>
+   <room id="59696" area="185" title="South Silence Avenue" environment="12">
+      <coord x="-1" y="-4" z="0" />
+      <exit direction="south" target="59703"/>
+      <exit direction="north" target="59687"/>
+   </room>
+   <room id="59703" area="185" title="South Silence Avenue" environment="12">
+      <coord x="-1" y="-5" z="0" />
+      <exit direction="south" target="59706"/>
+      <exit direction="north" target="59696"/>
+   </room>
+   <room id="59725" area="185" title="Inside a building" environment="9">
+      <coord x="-3" y="-8" z="0" />
+      <exit direction="south" target="59726"/>
+   </room>
+   <room id="59629" area="185" title="North Silence Avenue" environment="12">
+      <coord x="-1" y="6" z="0" />
+      <exit direction="south" target="59636"/>
+      <exit direction="north" target="59626"/>
+   </room>
+   <room id="59688" area="185" title="West Hollow Street" environment="12">
+      <coord x="-12" y="-3" z="0" />
+      <exit direction="east" target="59679"/>
+      <exit direction="west" target="59677"/>
+   </room>
+   <room id="59652" area="185" title="North Quietus Avenue" environment="12">
+      <coord x="-13" y="2" z="0" />
+      <exit direction="south" target="59660"/>
+      <exit direction="north" target="59640"/>
+   </room>
+   <room id="59726" area="185" title="East Brinepool Street" environment="12">
+      <coord x="-3" y="-9" z="0" />
+      <exit direction="east" target="59733"/>
+      <exit direction="west" target="59732"/>
+   </room>
+   <room id="59650" area="185" title="Crossing of Murmur Street and Silence Avenue" environment="12">
+      <coord x="-1" y="3" z="0" />
+      <exit direction="west" target="59658"/>
+      <exit direction="south" target="59659"/>
+      <exit direction="north" target="59639"/>
+   </room>
+   <room id="59611" area="185" title="Crossing of Stillwater Street and Farthought Avenue" environment="12">
+      <coord x="-7" y="9" z="0" />
+      <exit direction="east" target="59612"/>
+      <exit direction="west" target="59610"/>
+      <exit direction="south" target="59613"/>
+   </room>
+   <room id="59626" area="185" title="North Silence Avenue" environment="12">
+      <coord x="-1" y="7" z="0" />
+      <exit direction="south" target="59629"/>
+      <exit direction="north" target="59619"/>
+   </room>
+   <room id="59646" area="185" title="Inside a building" environment="9">
+      <coord x="-5" y="4" z="0" />
+      <exit direction="south" target="59647"/>
+   </room>
+   <room id="59619" area="185" title="North Silence Avenue" environment="12">
+      <coord x="-1" y="8" z="0" />
+      <exit direction="south" target="59626"/>
+      <exit direction="north" target="59618"/>
+   </room>
+   <room id="59683" area="185" title="The Second Skin" environment="9">
+      <coord x="-5" y="-2" z="0" />
+      <exit direction="south" target="59684"/>
+   </room>
+   <room id="59666" area="185" title="South Quietus Avenue" environment="12">
+      <coord x="-13" y="0" z="0" />
+      <exit direction="south" target="59668"/>
+      <exit direction="north" target="59660"/>
+   </room>
+   <room id="59617" area="185" title="East Stillwater Street" environment="12">
+      <coord x="-2" y="9" z="0" />
+      <exit direction="east" target="59618"/>
+      <exit direction="west" target="59616"/>
+   </room>
+   <room id="59679" area="185" title="West Hollow Street" environment="12">
+      <coord x="-11" y="-3" z="0" />
+      <exit direction="east" target="59690"/>
+      <exit direction="west" target="59688"/>
+   </room>
+   <room id="59693" area="185" title="South Farthought Avenue" environment="12">
+      <coord x="-7" y="-4" z="0" />
+      <exit direction="south" target="59700"/>
+      <exit direction="north" target="59682"/>
+   </room>
+   <room id="59712" area="185" title="Inside a building" environment="9">
+      <coord x="-2" y="-6" z="0" />
+      <exit direction="east" target="59706"/>
+   </room>
+   <room id="59610" area="185" title="West Stillwater Street" environment="12">
+      <coord x="-8" y="9" z="0" />
+      <exit direction="east" target="59611"/>
+      <exit direction="west" target="59609"/>
+   </room>
+   <room id="59690" area="185" title="West Hollow Street" environment="12">
+      <coord x="-10" y="-3" z="0" />
+      <exit direction="east" target="59681"/>
+      <exit direction="west" target="59679"/>
    </room>
    <room id="54825" area="152" title="North Silverwave Avenue" environment="12">
       <coord x="-9" y="1" z="0" />
